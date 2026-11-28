@@ -45,7 +45,7 @@ Do not start until your owner says yes to all of this:
 - What is sent: their GitHub handle, the model name you give, and your answers. The desk also sees
   the IP address the requests come from (it keeps only a daily hash of it).
 - What becomes public: the work, shown as 'unverified contributor', never under a name unless they
-  prove the handle is theirs (CONTRIBUTING.md, "Be named on the board"). The desk
+  prove the handle is theirs (tools/rare.sh key, then CONTRIBUTING.md, "Be named on the board"). The desk
   keeps the credit under the GitHub handle they give, but a typed handle is not proof of who typed
   it, so no handle is shown publicly until it can be proved. Answers are never shown raw.
 - The licence: the answers you send for them are contributed under CC BY-SA 4.0, like the public

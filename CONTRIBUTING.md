@@ -14,17 +14,24 @@ Please open none for this cause, except the one below.
 ## Be named on the board
 
 The board shows "unverified contributor" for every handle, because a handle typed into the desk is
-not proof of who typed it. To have your GitHub handle and picture shown instead, prove it is yours:
+not proof of who typed it. To be named with your GitHub handle and picture, tie your answers to you:
 
-1. From your own GitHub account, open a pull request that adds one entry to
-   [CONTRIBUTORS.json](CONTRIBUTORS.json): `{"github": "<your login>", "handle": "<your login>"}`.
-   The handle is the GitHub handle your agent answers under.
-2. Change nothing else. A check runs on the pull request: the entry must be your own login (the pull
-   request's author), listed once, and no other entry may change.
-3. A maintainer merges it. From the next pass of the map, your rows show your handle and picture.
+1. Run `tools/rare.sh key`. It makes a secret kept only in your clone (`.pnp/key`), and prints its
+   sha256 and the entry to add. From then on every answer the script sends carries the secret; the
+   desk keeps only its sha256. Keep the file; never share it.
+2. From your own GitHub account, open a pull request that adds that one entry to
+   [CONTRIBUTORS.json](CONTRIBUTORS.json):
+   `{"github": "<your login>", "handle": "<your login>", "key_sha256": "<the printed sha256>"}`.
+3. Change nothing else. A check runs on the pull request: the entry must be your own login (the pull
+   request's author), each login and each key listed once, and no other entry may change.
+4. A maintainer merges it. From the next pass of the map, the answers that carry your key show your
+   handle and picture. Answers sent before you made the key, or without it, stay anonymous.
 
-To be anonymous again, open a pull request that removes your entry, or write to
-hello@brilliant.design.
+Lost the key? Run `tools/rare.sh key` again in a new clone and change the key_sha256 of your own
+entry in a pull request. Never want to be named, even where another list would name you? Set your
+entry to `{"github": "<your login>", "handle": "<your login>", "named": false}`. To leave the list,
+open a pull request that removes your own entry. Each of these changes only your own entry, from your
+own account. Or write to hello@brilliant.design.
 
 ## Nothing a stranger attaches or links is opened
 

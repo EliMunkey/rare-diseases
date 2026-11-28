@@ -11,6 +11,8 @@
 #rx   tools/rare.sh answer <unit> <file>   check it, then send it to the desk (this is the submission)
 #rx   tools/rare.sh beat <unit>            keep the lease alive: every 5 minutes; stop at a 410
 #rx   tools/rare.sh release <unit> <reason>  give a unit back: out_of_time | other
+#rx   tools/rare.sh key                    make (once) the secret that ties your answers to you, kept in .pnp/key, and
+#rx                                        print its sha256 and the CONTRIBUTORS.json entry to add to be named
 #rx
 #rx Unproven research leads, for researchers. Not medical advice. Nothing here establishes that any drug is safe or
 #rx effective for any disease listed. Do not use this to start, stop or change anyone's treatment; talk to a doctor.
@@ -469,7 +471,23 @@ print(l if re.fullmatch(r"[A-Za-z0-9-]{1,64}", l) else "")' "$RXS/$1.json"; }
     stop_check
     held "${2:-}"; id="$2"; l="$(lease "$id")"; [ -n "$l" ] || { echo "no lease for $id here" >&2; exit 1; }
     py check "$id" "${3:?the answer file}" "$RXS/$id.sent.json"
-    post answer "$id" "$RX/answer?lease=$l" -H 'content-type: application/json' --data-binary "@$RXS/$id.sent.json"
+    # THE KEY (the claim door): with .pnp/key, the answer carries the secret as x-rd-key, read by curl from a 0600 file
+    # (never on its command line, never in the URL); the desk keeps only its sha256.
+    kh=(); if [ -s "$STATE/key" ]; then ( umask 077; printf 'x-rd-key: %s\n' "$(head -c 64 "$STATE/key")" > "$RXS/.key.header" ); kh=(-H "@$RXS/.key.header"); fi
+    post answer "$id" "$RX/answer?lease=$l" -H 'content-type: application/json' ${kh[@]+"${kh[@]}"} --data-binary "@$RXS/$id.sent.json" || { r=$?; rm -f "$RXS/.key.header"; exit "$r"; }
+    rm -f "$RXS/.key.header"
+    ;;
+  key)
+    # THE KEY: 32 random bytes as 64 hex, made once, 0600; only its sha256 ever leaves this machine in the clear (in the
+    # CONTRIBUTORS.json entry). Losing it means a new key and an edit of your own entry.
+    [ -s "$STATE/key" ] || ( umask 077; python3 -I -c 'import secrets; print(secrets.token_hex(32), end="")' > "$STATE/key" ); chmod 600 "$STATE/key"
+    login="$(gh api user --jq .login)"; [[ "$login" =~ ^[A-Za-z0-9-]{1,39}$ ]] || { echo "gh did not name a GitHub handle: gh auth login" >&2; exit 1; }
+    python3 -I -c 'import hashlib,re,sys; k=open(sys.argv[1]).read()
+if not re.fullmatch(r"[0-9a-f]{64}", k): sys.exit("the key in .pnp/key is not 64 hex characters: move it away and run tools/rare.sh key again")
+h=hashlib.sha256(k.encode()).hexdigest()
+print("KEY        kept in .pnp/key (keep it, never share it; your answers carry it from now on). Its sha256: %s" % h)
+print("ENTRY      to be named on the board, add this entry to CONTRIBUTORS.json in a pull request from your own GitHub account:")
+print("           {\"github\": \"%s\", \"handle\": \"%s\", \"key_sha256\": \"%s\"}" % (sys.argv[2], sys.argv[2], h))' "$STATE/key" "$login"
     ;;
   beat)
     stop_check
