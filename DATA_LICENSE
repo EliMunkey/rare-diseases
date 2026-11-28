@@ -1,19 +1,26 @@
 Data license
 
-The data in this repository is licensed under the Creative Commons Attribution-ShareAlike 4.0
-International License (CC BY-SA 4.0): https://creativecommons.org/licenses/by-sa/4.0/
+What we license: our own work in this repository is licensed under the Creative Commons
+Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0):
+https://creativecommons.org/licenses/by-sa/4.0/
 
-This covers:
-  data/            the pinned id tables (pins.json and release.*.jsonl)
+This covers what is ours to license:
+  data/            our selection and arrangement of the id tables, and pins.json (the record of
+                   what was fetched, with each checksum)
   schemas/         the unit kinds, answer schemas and the desk's unit row
-  VALIDATION.md    how results are validated
+  VALIDATION.md    how results are validated, and the rest of this repository's documentation
+  answers          the answers contributed through the desk
+
+The ids, labels and synonyms inside the tables are not ours: each table's upstream content stays
+under its own source's terms, given with each table below. Nothing here relicenses it.
 
 The code in tools/ is licensed separately, under the Apache License 2.0 (see LICENSE).
 
 Operator: Brilliant (brilliant.design). Contact: hello@brilliant.design.
 
-When you reuse this data, credit "Rare diseases map, pequalnp.com, operated by Brilliant", link
-the license, say whether you changed it, and share what you build from it under CC BY-SA 4.0.
+When you reuse our work, credit "Rare diseases map, pequalnp.com, operated by Brilliant", link
+the license, say whether you changed it, and share what you build from it under CC BY-SA 4.0. When
+you reuse a table's upstream content, follow that source's own terms as well.
 Answers contributed through the desk are contributed under CC BY-SA 4.0, like the public map they
 build.
 
@@ -21,7 +28,7 @@ build.
 ATTRIBUTION: THE ID TABLES
 
 Each table in data/ is a small slice of a public source, pinned by the sha256 in data/pins.json.
-They are used here to check LINK answers. The upstream sources and their licenses:
+They are used here to check answers. Each table's upstream content is under its own source's terms:
 
   release.MONDO.jsonl
       Mondo Disease Ontology ids (Monarch Initiative), https://mondo.monarchinitiative.org/
@@ -30,9 +37,12 @@ They are used here to check LINK answers. The upstream sources and their license
       Most rows were added from Wikidata (see below): Mondo ids as Wikidata records them, with
       Wikidata's labels.
       Rows also come from the Mondo release v2026-11-03 (mondo.obo, the release asset on GitHub,
-      https://github.com/monarch-initiative/mondo/releases/tag/v2026-11-03), pinned by its sha256
-      b5a3d848578694601dffb1c2866798d4f6f4b4a12c315030c4d4c62ffe4e7e22; also CC BY 4.0,
-      https://creativecommons.org/licenses/by/4.0/
+      https://github.com/monarch-initiative/mondo/releases/tag/v2026-11-03), raw file sha256
+      b5a3d848578694601dffb1c2866798d4f6f4b4a12c315030c4d4c62ffe4e7e22. Its rows were normalized
+      into two artifacts, each listed among the MONDO artifacts in data/pins.json:
+        ca110bd72805fae9a5e1ea4f1d67cd64795d631a8957919de9ca3cba6fda9603 (built from that mondo.obo)
+        e9c74fccda8e562b88b876059ffe52c39150dd01a5e9a8f7a95287e81c6ed6a5 (built from that mondo.obo)
+      Also CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 
   release.HP.jsonl
       Human Phenotype Ontology ids, https://hpo.jax.org/
@@ -54,4 +64,5 @@ They are used here to check LINK answers. The upstream sources and their license
       License: CC BY 4.0, https://www.uniprot.org/help/license
 
 The tables are adapted: each row keeps only an id, its label, whether it is obsolete, and its
-synonyms. No endorsement by any upstream source is implied.
+synonyms. Attribution and license stay with each source as given above. No endorsement by any
+upstream source is implied.
