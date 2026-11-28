@@ -174,6 +174,16 @@ for i in 1 2 3 4 5 6 7 8; do grep -qF "$kh" "$t/key.$i" || fail "concurrent key 
 run next; printf '{"id": "MONDO:0010526"}\n' > "$t/a.json"; run answer "$U1" "$t/a.json"; [ "$rc" = 0 ] || fail "an answer after concurrent keys"
 [ -z "$(ls -A "$t/repo/.pnp/raredx" | grep 'key')" ] || fail "an answer left its key header behind: $(ls -A "$t/repo/.pnp/raredx")"
 ! grep -qE '\.key\.header"' "$script" || fail "the header file has a fixed name"
+# rt1 and rt2 (28 Nov): ONE cleanup handler for the whole program, set once, that every temporary file joins (the program
+# file, a header file, the key staging file): nothing is left behind after a keyed answer. A key that is readable by the
+# group or the world is refused (it may have been read), for key and for answer alike, and nothing is sent.
+[ "$(grep -vE '^[[:space:]]*#' "$script" | grep -cE '(^|[;&|[:space:]])trap ')" = 1 ] || fail "the script sets more than one trap: $(grep -nE '(^|[;&|[:space:]])trap ' "$script")"
+[ -z "$(ls -A "$t/repo/.pnp/raredx" | grep -E '^\.(rx|hdr|key)\.')" ] || fail "a temporary file outlived the run: $(ls -A "$t/repo/.pnp/raredx")"
+chmod 644 "$t/repo/.pnp/key"
+run key; [ "$rc" = 1 ] && grep -q 'readable by others' "$t/err" || fail "a group- or world-readable key was not refused by key"
+run next; : > "$t/desk/log"; printf '{"id": "MONDO:0010526"}\n' > "$t/a.json"; run answer "$U1" "$t/a.json"
+[ "$rc" = 1 ] && grep -q 'readable by others' "$t/err" && ! grep -q '^POST' "$t/desk/log" || fail "a group- or world-readable key was not refused by answer, or something was sent"
+chmod 600 "$t/repo/.pnp/key"
 
 # THE PINNED ID TABLES: a LINK id that is not a row of the clone's data/release.<PREFIX>.jsonl is refused at check, with
 # nothing sent; next compares the clone's pins with the desk's (status.json pins) and says which side is older
