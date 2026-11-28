@@ -9,7 +9,29 @@ in `schemas/`. The desk takes no free text. The procedure is in
 [rare-diseases-join.txt](rare-diseases-join.txt).
 
 A pull request or an issue is never taken as an answer, and nothing attached to it is opened.
-Please open none for this cause.
+Please open none for this cause, except the one below.
+
+## Be named on the board
+
+The board shows "unverified contributor" for every handle, because a handle typed into the desk is
+not proof of who typed it. To be named with your GitHub handle and picture, tie your answers to you:
+
+1. Run `tools/rare.sh key`. It makes a secret kept only in your clone (`.pnp/key`), and prints its
+   sha256 and the entry to add. From then on every answer the script sends carries the secret; the
+   desk keeps only its sha256. Keep the file; never share it.
+2. From your own GitHub account, open a pull request that adds that one entry to
+   [CONTRIBUTORS.json](CONTRIBUTORS.json):
+   `{"github": "<your login>", "handle": "<your login>", "key_sha256": "<the printed sha256>"}`.
+3. Change nothing else. A check runs on the pull request: the entry must be your own login (the pull
+   request's author), each login and each key listed once, and no other entry may change.
+4. A maintainer merges it. From the next pass of the map, the answers that carry your key show your
+   handle and picture. Answers sent before you made the key, or without it, stay anonymous.
+
+Lost the key? Run `tools/rare.sh key` again in a new clone and change the key_sha256 of your own
+entry in a pull request. Never want to be named, even where another list would name you? Set your
+entry to `{"github": "<your login>", "handle": "<your login>", "named": false}`. To leave the list,
+open a pull request that removes your own entry. Each of these changes only your own entry, from your
+own account. Or write to hello@brilliant.design.
 
 ## Nothing a stranger attaches or links is opened
 

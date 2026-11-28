@@ -147,6 +147,43 @@ printf '{"id": "MONDO:0010526"}\n' > "$t/a.json"; run answer "$U1" "$t/a.json"; 
 grep -q '^POST /raredx/answer?lease=lease-1$' "$t/desk/log" || fail "the answer went to the wrong door: $(cat "$t/desk/log")"
 cmp -s "$t/desk/body.$(ls "$t/desk" | grep -c '^body\.')" "$t/a.json" || fail "the body sent is not the answer file byte for byte"
 [ ! -e "$t/repo/.pnp/raredx/$U1.json" ] || fail "the unit is still held here after its answer"
+# THE KEY (the claim door): with no key the answer carried no x-rd-key. tools/rare.sh key makes one secret under .pnp/
+# (0600, 64 hex), prints its sha256 and the CONTRIBUTORS.json entry to add (never the secret), and is stable; from then on
+# each answer carries the secret as the x-rd-key header (from a file, never on curl's command line or in the URL).
+[ -z "$(ls "$t/desk" | grep '^rdkey\.')" ] || fail "an answer sent a key before there was one"
+fresh; unit_link "$S1" | with_pins "$TV" same | routes
+run key; [ "$rc" = 0 ] || fail "key"
+sec="$(cat "$t/repo/.pnp/key")"; [[ "$sec" =~ ^[0-9a-f]{64}$ ]] || fail "the key is not 64 hex"
+[ "$(stat -f %Lp "$t/repo/.pnp/key" 2>/dev/null || stat -c %a "$t/repo/.pnp/key")" = 600 ] || fail "the key file is not 0600"
+kh="$(python3 -I -c 'import hashlib,sys; print(hashlib.sha256(sys.argv[1].encode()).hexdigest())' "$sec")"
+grep -qF "\"key_sha256\": \"$kh\"" "$t/out" || fail "key did not print the entry with the key's sha256: $(cat "$t/out")"
+! grep -qF "$sec" "$t/out" "$t/err" || fail "key printed the secret"
+run key; [ "$rc" = 0 ] && grep -qF "$kh" "$t/out" && [ "$(cat "$t/repo/.pnp/key")" = "$sec" ] || fail "key changed on a second run"
+run next; [ "$rc" = 0 ] || fail "next with a key"
+printf '{"id": "MONDO:0010526"}\n' > "$t/a.json"; run answer "$U1" "$t/a.json"; [ "$rc" = 0 ] || fail "an answer with a key"
+[ "$(cat "$t/desk/rdkey.$(ls "$t/desk" | grep -c '^body\.')" 2>/dev/null)" = "$sec" ] || fail "the answer did not carry the key as x-rd-key"
+! grep -qF "$sec" "$t/desk/log" || fail "the key reached a URL"
+# rt2 (28 Nov): the key is made exclusively (never two secrets, never a half-written file), and each answer's header file
+# is its own private temporary file, removed when the request ends.
+fresh; unit_link "$S1" | with_pins "$TV" same | routes
+kp=(); for i in 1 2 3 4 5 6 7 8; do (cd "$t/repo" && PATH="$t/bin:$PATH" PNP_DESK="$D" /bin/bash tools/rare.sh key > "$t/key.$i" 2>&1) & kp+=($!); done; wait "${kp[@]}"
+sec="$(cat "$t/repo/.pnp/key")"; [[ "$sec" =~ ^[0-9a-f]{64}$ ]] || fail "concurrent key runs left no whole key"
+kh="$(python3 -I -c 'import hashlib,sys; print(hashlib.sha256(sys.argv[1].encode()).hexdigest())' "$sec")"
+for i in 1 2 3 4 5 6 7 8; do grep -qF "$kh" "$t/key.$i" || fail "concurrent key run $i printed another key: $(cat "$t/key.$i")"; done
+[ -z "$(ls -A "$t/repo/.pnp" | grep -v '^key$' | grep -v '^raredx$')" ] || fail "key left a temporary file: $(ls -A "$t/repo/.pnp")"
+run next; printf '{"id": "MONDO:0010526"}\n' > "$t/a.json"; run answer "$U1" "$t/a.json"; [ "$rc" = 0 ] || fail "an answer after concurrent keys"
+[ -z "$(ls -A "$t/repo/.pnp/raredx" | grep 'key')" ] || fail "an answer left its key header behind: $(ls -A "$t/repo/.pnp/raredx")"
+! grep -qE '\.key\.header"' "$script" || fail "the header file has a fixed name"
+# rt1 and rt2 (28 Nov): ONE cleanup handler for the whole program, set once, that every temporary file joins (the program
+# file, a header file, the key staging file): nothing is left behind after a keyed answer. A key that is readable by the
+# group or the world is refused (it may have been read), for key and for answer alike, and nothing is sent.
+[ "$(grep -vE '^[[:space:]]*#' "$script" | grep -cE '(^|[;&|[:space:]])trap ')" = 1 ] || fail "the script sets more than one trap: $(grep -nE '(^|[;&|[:space:]])trap ' "$script")"
+[ -z "$(ls -A "$t/repo/.pnp/raredx" | grep -E '^\.(rx|hdr|key)\.')" ] || fail "a temporary file outlived the run: $(ls -A "$t/repo/.pnp/raredx")"
+chmod 644 "$t/repo/.pnp/key"
+run key; [ "$rc" = 1 ] && grep -q 'readable by others' "$t/err" || fail "a group- or world-readable key was not refused by key"
+run next; : > "$t/desk/log"; printf '{"id": "MONDO:0010526"}\n' > "$t/a.json"; run answer "$U1" "$t/a.json"
+[ "$rc" = 1 ] && grep -q 'readable by others' "$t/err" && ! grep -q '^POST' "$t/desk/log" || fail "a group- or world-readable key was not refused by answer, or something was sent"
+chmod 600 "$t/repo/.pnp/key"
 
 # THE PINNED ID TABLES: a LINK id that is not a row of the clone's data/release.<PREFIX>.jsonl is refused at check, with
 # nothing sent; next compares the clone's pins with the desk's (status.json pins) and says which side is older

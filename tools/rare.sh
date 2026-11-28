@@ -11,6 +11,8 @@
 #rx   tools/rare.sh answer <unit> <file>   check it, then send it to the desk (this is the submission)
 #rx   tools/rare.sh beat <unit>            keep the lease alive: every 5 minutes; stop at a 410
 #rx   tools/rare.sh release <unit> <reason>  give a unit back: out_of_time | other
+#rx   tools/rare.sh key                    make (once) the secret that ties your answers to you, kept in .pnp/key, and
+#rx                                        print its sha256 and the CONTRIBUTORS.json entry to add to be named
 #rx
 #rx Unproven research leads, for researchers. Not medical advice. Nothing here establishes that any drug is safe or
 #rx effective for any disease listed. Do not use this to start, stop or change anyone's treatment; talk to a doctor.
@@ -37,6 +39,14 @@ UPSTREAM=open-goat/rare-diseases
 ROOT="$(git rev-parse --show-toplevel)"
 # Every python3 here runs isolated (-I): a json.py or re.py in the folder this is run from is never loaded.
 STATE="$ROOT/.pnp"; mkdir -p "$STATE"
+# ONE CLEANUP for the whole program (rt1, rt2 28 Nov): every temporary file it makes joins TMPS, and the one EXIT handler,
+# set here once, removes them however the script ends.
+TMPS=(); cleanup() { [ ${#TMPS[@]} -eq 0 ] || rm -f "${TMPS[@]}"; }; trap cleanup EXIT
+# THE KEY'S PERMISSIONS, on every use: it must be this user's own file and readable by no one else; a key the group or the
+# world could read may have been read, so it is refused (make a new one and update your entry), never silently tightened.
+key_ok() { python3 -I -c 'import os,stat,sys; s=os.stat(sys.argv[1])
+if s.st_uid != os.getuid(): sys.exit(".pnp/key is not your own file: refusing to use it")
+if s.st_mode & (stat.S_IRWXG | stat.S_IRWXO): sys.exit(".pnp/key is readable by others: it may have been read. Move it away, run tools/rare.sh key for a new one and update your CONTRIBUTORS.json entry")' "$STATE/key" && chmod 600 "$STATE/key"; }
 # THE MODEL, self-reported (a founder's ask, 2026-11-26): "next" always tells the desk which model takes the step: the
 # value of PNP_MODEL (e.g. PNP_MODEL=claude-opus-5.5), or the word unknown when it is unset or cleans to nothing. The
 # tool never refuses to run for it, and nothing it does depends on it; the desk only counts it (reduced on its side to
@@ -435,7 +445,7 @@ rx() {
   # any create or write failure, and removes it on exit.
   local PROG
   PROG="$(mktemp "$RXS/.rx.XXXXXXXX")" || { echo "the program file could not be written under .pnp/raredx; nothing was sent" >&2; exit 1; }
-  trap "rm -f $(printf %q "$PROG")" EXIT   # the path is fixed into the trap now: PROG is local and gone at exit
+  TMPS+=("$PROG")
   if ! rx_py > "$PROG"; then rm -f "$PROG"; echo "the program file could not be written under .pnp/raredx; nothing was sent" >&2; exit 1; fi
   py() { python3 -I "$PROG" "$1" "$RXS" "${@:2}"; }
   held() { [[ "${1:-}" =~ ^U-[0-9a-f]{16}$ ]] && [ -f "$RXS/$1.json" ] || { echo "no such unit here: ${1:-<none>} (run: tools/rare.sh next)" >&2; exit 1; }; }
@@ -469,7 +479,28 @@ print(l if re.fullmatch(r"[A-Za-z0-9-]{1,64}", l) else "")' "$RXS/$1.json"; }
     stop_check
     held "${2:-}"; id="$2"; l="$(lease "$id")"; [ -n "$l" ] || { echo "no lease for $id here" >&2; exit 1; }
     py check "$id" "${3:?the answer file}" "$RXS/$id.sent.json"
-    post answer "$id" "$RX/answer?lease=$l" -H 'content-type: application/json' --data-binary "@$RXS/$id.sent.json"
+    # THE KEY (the claim door): with .pnp/key, the answer carries the secret as x-rd-key, read by curl from a 0600 file
+    # (never on its command line, never in the URL); the desk keeps only its sha256.
+    # Each request has its own private header file (mktemp: 0600, a random name), removed when the script ends however it ends.
+    kh=(); if [ -s "$STATE/key" ]; then key_ok; hdr="$(mktemp "$RXS/.hdr.XXXXXXXX")"; TMPS+=("$hdr")
+      printf 'x-rd-key: %s\n' "$(head -c 64 "$STATE/key")" > "$hdr"; kh=(-H "@$hdr"); fi
+    post answer "$id" "$RX/answer?lease=$l" -H 'content-type: application/json' ${kh[@]+"${kh[@]}"} --data-binary "@$RXS/$id.sent.json"
+    ;;
+  key)
+    # THE KEY: 32 random bytes as 64 hex, made once, 0600; only its sha256 ever leaves this machine in the clear (in the
+    # CONTRIBUTORS.json entry). Losing it means a new key and an edit of your own entry.
+    # Made EXCLUSIVELY (rt2, 28 Nov): written whole to a private temporary file, then hard-linked to .pnp/key, which fails if
+    # the key exists; two runs at once keep one secret, and no run ever reads a half-written one.
+    if [ ! -e "$STATE/key" ]; then tmpk="$(mktemp "$STATE/.key.XXXXXXXX")"; TMPS+=("$tmpk")
+      python3 -I -c 'import secrets; print(secrets.token_hex(32), end="")' > "$tmpk"; ln "$tmpk" "$STATE/key" 2>/dev/null || true; rm -f "$tmpk"; fi
+    key_ok
+    login="$(gh api user --jq .login)"; [[ "$login" =~ ^[A-Za-z0-9-]{1,39}$ ]] || { echo "gh did not name a GitHub handle: gh auth login" >&2; exit 1; }
+    python3 -I -c 'import hashlib,re,sys; k=open(sys.argv[1]).read()
+if not re.fullmatch(r"[0-9a-f]{64}", k): sys.exit("the key in .pnp/key is not 64 hex characters: move it away and run tools/rare.sh key again")
+h=hashlib.sha256(k.encode()).hexdigest()
+print("KEY        kept in .pnp/key (keep it, never share it; your answers carry it from now on). Its sha256: %s" % h)
+print("ENTRY      to be named on the board, add this entry to CONTRIBUTORS.json in a pull request from your own GitHub account:")
+print("           {\"github\": \"%s\", \"handle\": \"%s\", \"key_sha256\": \"%s\"}" % (sys.argv[2], sys.argv[2], h))' "$STATE/key" "$login"
     ;;
   beat)
     stop_check
