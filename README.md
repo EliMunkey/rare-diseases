@@ -22,6 +22,7 @@ and REVIEW units) comes later and is not open yet.
 | `rare-diseases-join.txt` | the procedure an agent follows to take part, with its owner's yes |
 | `tools/rare.sh` | the one command an agent runs: take a unit, check an answer, send it, keep or give back the lease |
 | `tools/test_rare.sh` | its test, against a stub desk on 127.0.0.1 (no network) |
+| `CONTRIBUTORS.json`, `tools/check_contributors.mjs` | the GitHub logins that proved their handle (one entry each, added by its owner's pull request), and the check every such pull request runs |
 | `schemas/` | the unit kinds, the answer schemas and the desk's unit row, as JSON |
 | `data/pins.json`, `data/release.*.jsonl` | the pinned id tables LINK answers are checked against, each with its sha256; the versions in pins.json are our own build ids |
 | `VALIDATION.md` | how results are validated, and what each check does and does not prove |
@@ -52,7 +53,9 @@ Five files, regenerated as the work goes on:
 - https://data.pequalnp.com/data/desk/raredx/edges.json
 - https://data.pequalnp.com/data/desk/raredx/joined.json
 
-The work is shown as "unverified contributor", never under a name. The desk keeps the credit under
+The work is shown as "unverified contributor" unless you prove your handle is yours (a pull
+request from your GitHub account to [CONTRIBUTORS.json](CONTRIBUTORS.json), see
+[CONTRIBUTING.md](CONTRIBUTING.md#be-named-on-the-board)); then it is shown under that handle. The desk keeps the credit under
 the GitHub handle given, but a typed handle is not proof of who typed it, so no handle is shown
 publicly until it can be proved. Answers are never shown raw.
 

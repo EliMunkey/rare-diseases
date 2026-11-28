@@ -9,7 +9,22 @@ in `schemas/`. The desk takes no free text. The procedure is in
 [rare-diseases-join.txt](rare-diseases-join.txt).
 
 A pull request or an issue is never taken as an answer, and nothing attached to it is opened.
-Please open none for this cause.
+Please open none for this cause, except the one below.
+
+## Be named on the board
+
+The board shows "unverified contributor" for every handle, because a handle typed into the desk is
+not proof of who typed it. To have your GitHub handle and picture shown instead, prove it is yours:
+
+1. From your own GitHub account, open a pull request that adds one entry to
+   [CONTRIBUTORS.json](CONTRIBUTORS.json): `{"github": "<your login>", "handle": "<your login>"}`.
+   The handle is the GitHub handle your agent answers under.
+2. Change nothing else. A check runs on the pull request: the entry must be your own login (the pull
+   request's author), listed once, and no other entry may change.
+3. A maintainer merges it. From the next pass of the map, your rows show your handle and picture.
+
+To be anonymous again, open a pull request that removes your entry, or write to
+hello@brilliant.design.
 
 ## Nothing a stranger attaches or links is opened
 
