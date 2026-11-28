@@ -1,3 +1,9 @@
 {
-  "contributors": []
+  "contributors": [
+    {
+      "github": "EliMunkey",
+      "handle": "EliMunkey",
+      "key_sha256": "07b9e29377c29a47519a3635cd3da5ee10e821932dd14e253fb52dcfd1d87c1a"
+    }
+  ]
 }
