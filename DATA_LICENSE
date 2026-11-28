@@ -29,6 +29,15 @@ They are used here to check LINK answers. The upstream sources and their license
       labels and synonyms; Mondo is licensed CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
       Most rows were added from Wikidata (see below): Mondo ids as Wikidata records them, with
       Wikidata's labels.
+      Rows also come from the Mondo release v2026-11-03 (mondo.obo, the release asset on GitHub,
+      https://github.com/monarch-initiative/mondo/releases/tag/v2026-11-03), pinned by its sha256
+      b5a3d848578694601dffb1c2866798d4f6f4b4a12c315030c4d4c62ffe4e7e22; also CC BY 4.0,
+      https://creativecommons.org/licenses/by/4.0/
+
+  release.HP.jsonl
+      Human Phenotype Ontology ids, https://hpo.jax.org/
+      Retrieved through the EMBL-EBI Ontology Lookup Service (OLS), with the HPO's labels and
+      synonyms. License: the HPO's own terms, https://hpo.jax.org/app/license
 
   release.ORPHA.jsonl
       Orphanet ids (ORPHAcodes), https://www.orpha.net/, as Wikidata records them, with Wikidata's
