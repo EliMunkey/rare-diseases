@@ -1,7 +1,9 @@
+{"id":"MONDO:0000004","label":"adrenocortical insufficiency","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000009","label":"inherited bleeding disorder, platelet-type","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000048","label":"immunoglobulin A deficiency","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000050","label":"isolated growth hormone deficiency","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000078","label":"acrocephalosyndactylia","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0000082","label":"pelvic organ prolapse","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000087","label":"polymicrogyria","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000088","label":"precocious puberty","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000107","label":"auriculo condylar syndrome","obsolete":false,"synonyms":[]}
@@ -10,11 +12,14 @@
 {"id":"MONDO:0000128","label":"giant axonal neuropathy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000140","label":"familial congenital mirror movements","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000153","label":"transposition of great vessels","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0000159","label":"bone marrow failure syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0000190","label":"ventricular fibrillation","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000193","label":"cortisone reductase deficiency","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000209","label":"prenatal-onset spinal muscular atrophy with congenital bone fractures","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000211","label":"striatal degeneration, autosomal dominant","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000224","label":"carbohydrate metabolism disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000229","label":"Indian tick typhus","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0000248","label":"dengue shock syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000330","label":"endemic typhus","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000332","label":"sennetsu fever","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000334","label":"multinodular goiter","obsolete":false,"synonyms":[]}
@@ -26,17 +31,21 @@
 {"id":"MONDO:0000402","label":"small cell carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000421","label":"serine deficiency","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000425","label":"X-linked disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0000430","label":"mature T-cell and NK-cell non-Hodgkin lymphoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000432","label":"Waldenström macroglobulinemia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000437","label":"cerebellar ataxia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000443","label":"adenylosuccinase lyase deficiency","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000446","label":"midface dysplasia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000447","label":"polycystic liver disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0000448","label":"paraganglioma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000453","label":"short QT syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000456","label":"cerebral creatine deficiency syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000463","label":"urofacial syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0000465","label":"atrioventricular block","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000477","label":"focal dystonia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000503","label":"lung adenocarcinoma in situ","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000507","label":"inclusion body myopathy with Paget disease of bone and frontotemporal dementia","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0000521","label":"salivary gland carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000532","label":"lung combined type small cell adenocarcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000544","label":"mucosal melanoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000549","label":"cervical neuroblastoma","obsolete":false,"synonyms":[]}
@@ -53,10 +62,14 @@
 {"id":"MONDO:0000704","label":"lymphocytic colitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000728","label":"ptosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000733","label":"cornea plana","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0000745","label":"cardiac arrest","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000754","label":"anal fistula","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000763","label":"epithelial and subepithelial dystrophy","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0000820","label":"cerebral cavernous malformation","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000821","label":"cerebral cavernous malformation 3","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000823","label":"familial temporal lobe epilepsy 3","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0000831","label":"thrombotic disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0000837","label":"bone resorption disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000842","label":"Jansen's metaphyseal chondrodysplasia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000844","label":"spondyloepimetaphyseal dysplasia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000845","label":"fibrous dysplasia of bone","obsolete":false,"synonyms":[]}
@@ -64,77 +77,132 @@
 {"id":"MONDO:0000863","label":"myopathy, lactic acidosis, and sideroblastic anemia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000865","label":"congenital fiber-type disproportion","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000870","label":"childhood acute lymphocytic leukemia","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0000873","label":"lymphoblastic lymphoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000893","label":"mixed mucinous and nonmucinous bronchioloalveolar adenocarcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000902","label":"agenesis of the corpus callosum with peripheral neuropathy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000928","label":"eyelid melanoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000929","label":"balloon cell malignant melanoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000930","label":"nodular malignant melanoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000938","label":"gastric leiomyoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0000984","label":"thalassemia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0000995","label":"periodic paralysis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001014","label":"chronic leukemia","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0001023","label":"prolymphocytic leukemia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001029","label":"Klippel-Feil syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0001039","label":"tonsillitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001044","label":"esophageal atresia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001071","label":"intellectual disability","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001083","label":"Fanconi syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0001085","label":"interstitial nephritis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001095","label":"mediastinum neuroblastoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0001106","label":"kidney failure","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001129","label":"nasal cavity olfactory neuroblastoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001134","label":"essential hypertension","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001147","label":"meningocele","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001174","label":"conjunctival vascular disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001176","label":"lens disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0001187","label":"urinary bladder cancer","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001195","label":"spotted fever","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001220","label":"hypoparathyroidism","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0001221","label":"esophageal varices","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0001235","label":"appendix cancer","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001246","label":"typhus","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0001247","label":"social phobia","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0001280","label":"choroiditis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001290","label":"cutaneous small-vessel vasculitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001314","label":"chondrocalcinosis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0001325","label":"penile cancer","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001339","label":"portal vein thrombosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001347","label":"facioscapulohumeral muscular dystrophy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001359","label":"Kohler's disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0001383","label":"degenerative myopia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001384","label":"myopia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001414","label":"osteopoikilosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001416","label":"female reproductive organ cancer","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0001422","label":"primary aldosteronism","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0001436","label":"hemosiderosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001437","label":"pulmonary alveolar proteinosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001444","label":"Chagas disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001445","label":"neurogenic bladder","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0001475","label":"neutropenia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001482","label":"testicular leukemia","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0001505","label":"alcoholic hepatitis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0001528","label":"vulva cancer","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001531","label":"blood coagulation disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001549","label":"hemolytic-uremic syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001555","label":"neonatal thyrotoxicosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001558","label":"Potter's syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001569","label":"vestibular schwannoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0001572","label":"leiomyoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0001576","label":"telangiectasis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0001577","label":"respiratory syncytial virus infectious disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0001612","label":"carotid stenosis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0001632","label":"intracranial arteriosclerosis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0001657","label":"brain cancer","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001703","label":"color blindness","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0001705","label":"pure red-cell aplasia","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0001708","label":"pulmonary sarcoidosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001713","label":"congenital hypoplastic anemia","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0001718","label":"scleritis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001726","label":"childhood disintegrative disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001734","label":"tuberous sclerosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001741","label":"hyperparathyroidism","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0001744","label":"angle-closure glaucoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0001780","label":"premature ejaculation","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001809","label":"adhesions of uterus","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001822","label":"hypolipoproteinemia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001823","label":"sick sinus syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0001824","label":"polyneuropathy","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0001875","label":"epicondylitis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0001879","label":"anus cancer","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0001881","label":"toxic shock syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001945","label":"postencephalitic Parkinson disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001956","label":"capillary leak syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001982","label":"Niemann-Pick disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0001999","label":"primary pulmonary hypertension","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002009","label":"major depressive disorder","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002013","label":"lymphangioma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002016","label":"benign familial neonatal epilepsy","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002025","label":"psychiatric disorder","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002038","label":"head and neck carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002041","label":"fungal infectious disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002047","label":"pulmonary systemic sclerosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002049","label":"thrombocytopenia","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002050","label":"depressive disorder","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002082","label":"endocrine gland neoplasm","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002087","label":"peritoneum cancer","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002096","label":"malignant conjunctival melanoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002108","label":"thyroid cancer","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002113","label":"peritoneal carcinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002120","label":"neuroendocrine carcinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002129","label":"bone cancer","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002134","label":"physiological sexual disorder","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002145","label":"disorder of sex development","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002165","label":"rectal neoplasm","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002167","label":"rectum malignant melanoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002171","label":"giant cell tumor","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002177","label":"hyperinsulinism","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002214","label":"brain germinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002235","label":"eyelid neoplasm","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002243","label":"hemorrhagic disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002245","label":"blood platelet disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002247","label":"factor X deficiency","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002258","label":"pharyngitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002274","label":"monoclonal paraproteinemia disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002279","label":"iron metabolism disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002280","label":"anemia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002303","label":"central retinal vein occlusion","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002305","label":"thrombophilia","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002331","label":"nephrosis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002334","label":"hematopoietic and lymphoid system neoplasm","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002350","label":"familial nephrotic syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002356","label":"pancreas disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002358","label":"laryngeal carcinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002363","label":"papilloma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002367","label":"kidney cancer","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002370","label":"ovarian Brenner tumor","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002400","label":"synovitis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002406","label":"dermatitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002407","label":"capillary hemangioma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002412","label":"glycogen storage disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002413","label":"glycogen storage disease I","obsolete":false,"synonyms":[]}
@@ -145,16 +213,28 @@
 {"id":"MONDO:0002442","label":"long QT syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002447","label":"endometrial carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002461","label":"membranoproliferative glomerulonephritis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002462","label":"glomerulonephritis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002471","label":"bursitis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002474","label":"primary hyperoxaluria","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002492","label":"acute kidney injury","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002494","label":"substance-related disorder","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002531","label":"skin neoplasm","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002542","label":"spinal cord glioma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002543","label":"adult oligodendroglioma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002561","label":"lysosomal storage disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002562","label":"demyelinating disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002586","label":"thymus cancer","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002588","label":"spindle cell thymoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002598","label":"germinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002601","label":"teratoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002603","label":"angiomyolipoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002625","label":"Ewing sarcoma of bone","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002640","label":"optic nerve neoplasm","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002691","label":"liver cancer","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002714","label":"central nervous system cancer","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002715","label":"uterine cancer","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002718","label":"central nervous system teratoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002730","label":"childhood kidney neoplasm","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002735","label":"anal canal adenocarcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002749","label":"extracranial neuroblastoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002752","label":"ovary adenocarcinoma","obsolete":false,"synonyms":[]}
@@ -166,20 +246,33 @@
 {"id":"MONDO:0002876","label":"cervical adenosarcoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002877","label":"cervical carcinosarcoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002882","label":"colon neuroendocrine neoplasm","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002898","label":"skin cancer","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002899","label":"differentiating neuroblastoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002900","label":"cerebral neuroblastoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002911","label":"brain stem glioma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002912","label":"brainstem cancer","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002928","label":"carcinosarcoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002955","label":"vulva basal cell carcinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002959","label":"radiculopathy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002974","label":"cervix uterine cancer","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002975","label":"malignant breast melanoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002977","label":"autoimmune disorder of the nervous system","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0002989","label":"benign fibrous histiocytoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0002999","label":"central nervous system germinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0003001","label":"seminoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0003004","label":"macular degeneration","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0003005","label":"macular retinal edema","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0003008","label":"hereditary renal cell carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0003010","label":"multilocular cystic clear cell renal cell carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0003011","label":"mucinous tubular and spindle cell carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0003037","label":"hypotrichosis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0003046","label":"anus neoplasm","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0003050","label":"lung large cell carcinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0003059","label":"bile duct cancer","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0003060","label":"biliary tract cancer","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0003062","label":"intestinal benign neoplasm","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0003072","label":"retinal cancer","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0003085","label":"keratitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0003098","label":"mediastinal neural neoplasm","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0003111","label":"gastric neuroendocrine neoplasm","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0003118","label":"testicular Brenner tumor","obsolete":false,"synonyms":[]}
@@ -191,17 +284,24 @@
 {"id":"MONDO:0003170","label":"gliofibroma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0003175","label":"salivary gland adenoid cystic carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0003181","label":"lung adenoid cystic carcinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0003196","label":"appendix carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0003198","label":"small intestine adenocarcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0003233","label":"essential tremor","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0003235","label":"optic nerve glioma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0003266","label":"ependymal tumor","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0003268","label":"mixed glioma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0003304","label":"plexiform neurofibroma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0003332","label":"malignant struma ovarii","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0003345","label":"hilar cholangiocarcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0003360","label":"small intestine leiomyosarcoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0003382","label":"eyelid disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0003406","label":"sleep-wake disorder","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0003425","label":"ophthalmoplegia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0003429","label":"functioning pituitary adenoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0003437","label":"occult small cell lung carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0003438","label":"combined small cell lung carcinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0003478","label":"childhood ependymoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0003510","label":"malignant testicular germ cell tumor","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0003537","label":"precursor T-cell lymphoblastic leukemia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0003544","label":"spinal cord cancer","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0003556","label":"endometrial adenosquamous carcinoma","obsolete":false,"synonyms":[]}
@@ -213,6 +313,9 @@
 {"id":"MONDO:0003646","label":"rectum neuroendocrine neoplasm","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0003664","label":"hemolytic anemia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0003701","label":"thyroid gland diffuse sclerosing papillary carcinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0003751","label":"childhood germ cell tumor","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0003778","label":"inborn error of immunity","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0003781","label":"bronchitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0003789","label":"familial renal papillary carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0003792","label":"ovarian carcinosarcoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0003795","label":"ovarian small cell carcinoma","obsolete":false,"synonyms":[]}
@@ -224,9 +327,12 @@
 {"id":"MONDO:0003904","label":"lung occult squamous cell carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0003912","label":"malignant ciliary body melanoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0003933","label":"chest wall bone cancer","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0003937","label":"spondylitis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0003939","label":"muscle tissue disorder","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0003960","label":"pulmonary large cell neuroendocrine carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004024","label":"spinal cord neuroblastoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004035","label":"glomangiomatosis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004037","label":"retinal edema","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004064","label":"iris melanoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004069","label":"mitochondrial disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004087","label":"basaloid large cell lung carcinoma","obsolete":false,"synonyms":[]}
@@ -240,6 +346,7 @@
 {"id":"MONDO:0004142","label":"lung combined large cell neuroendocrine carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004156","label":"pancreatic colloid cystadenocarcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004187","label":"pseudosarcomatous fibromatosis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004192","label":"urethra cancer","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004198","label":"testicular yolk sac tumor, solid pattern","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004225","label":"monoclonal gammopathy of uncertain significance","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004237","label":"large cell carcinoma with rhabdoid phenotype","obsolete":false,"synonyms":[]}
@@ -249,19 +356,31 @@
 {"id":"MONDO:0004318","label":"pulmonary type ovarian small cell carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004380","label":"dendritic cell sarcoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004414","label":"tamoxifen-related endometrial lesion","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004425","label":"hyperthyroidism","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004484","label":"gallbladder melanoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004496","label":"myocarditis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004499","label":"lung hilum carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004500","label":"lung superior sulcus carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004548","label":"adult type testicular granulosa cell tumor","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004550","label":"malignant cornea melanoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004553","label":"extrinsic allergic alveolitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004561","label":"retinal melanoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004565","label":"intestinal obstruction","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004567","label":"ileus","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004573","label":"ariboflavinosis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004579","label":"retinoschisis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004608","label":"oropharynx cancer","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004609","label":"herpes simplex infectious disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004614","label":"chronic monocytic leukemia","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004631","label":"tongue cancer","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004639","label":"necrotizing enterocolitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004643","label":"myeloid leukemia","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004648","label":"vascular dementia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004653","label":"atypical chronic myeloid leukemia, BCR-ABL1 negative","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004658","label":"breast carcinoma in situ","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004660","label":"lung carcinoma in situ","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004669","label":"salivary gland cancer","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004691","label":"autosomal dominant polycystic kidney disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004726","label":"liver inflammatory pseudotumor","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004736","label":"amino acid metabolic disorder","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004737","label":"homocystinuria","obsolete":false,"synonyms":[]}
@@ -269,143 +388,300 @@
 {"id":"MONDO:0004739","label":"urea cycle disorder","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004745","label":"priapism","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004747","label":"cleft lip","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004766","label":"status asthmaticus","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004769","label":"orbital pseudotumor","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004771","label":"Fuchs' heterochromic uveitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004782","label":"diabetes insipidus","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004785","label":"blepharitis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004795","label":"otitis externa","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004815","label":"POEMS syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004817","label":"non-secretory plasma cell myeloma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004819","label":"indolent plasma cell myeloma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004822","label":"bronchiectasis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004823","label":"dextrocardia","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004833","label":"plantar fasciitis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004842","label":"stomatitis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004855","label":"tenosynovitis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004872","label":"hemorrhoid","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004885","label":"choroidal sclerosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004890","label":"partial central choroid dystrophy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004907","label":"bald head","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004927","label":"dacryocystocele","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004933","label":"hypoplastic left heart syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004938","label":"substance dependence","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004941","label":"eosinophilia-myalgia syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004948","label":"chronic lymphocytic leukemia","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004952","label":"Hodgkins lymphoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004957","label":"mucinous adenocarcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004959","label":"plasma cell neoplasm","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004961","label":"stage I endometrioid carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004962","label":"stage II endometrioid carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004970","label":"adenocarcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004971","label":"adenoid cystic carcinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004972","label":"adenoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004973","label":"adenosquamous lung carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004975","label":"Alzheimer disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004976","label":"amyotrophic lateral sclerosis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004977","label":"angioimmunoblastic T-cell lymphoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004979","label":"asthma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004980","label":"atopic eczema","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004981","label":"atrial fibrillation","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004982","label":"pancreatitis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004985","label":"bipolar disorder","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004986","label":"urinary bladder carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004991","label":"minimally invasive lung adenocarcinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004992","label":"cancer","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004993","label":"carcinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004994","label":"cardiomyopathy","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0004995","label":"cardiovascular disorder","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0004996","label":"childhood acute myeloid leukemia","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005002","label":"chronic obstructive pulmonary disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005003","label":"chronic pancreatitis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005004","label":"clear cell adenocarcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005006","label":"kidney clear cell sarcoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005008","label":"colorectal adenocarcinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005011","label":"Crohn disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005012","label":"cutaneous melanoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005015","label":"diabetes","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005016","label":"diabetic kidney disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005019","label":"diffuse scleroderma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005021","label":"dilated cardiomyopathy","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005023","label":"ductal breast carcinoma in situ","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005027","label":"epilepsy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005028","label":"esophagus adenocarcinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005029","label":"essential thrombocythemia","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005030","label":"fetal growth restriction","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005034","label":"thyroid gland follicular carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005035","label":"ganglioneuroblastoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005041","label":"glaucoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005044","label":"hypertensive disorder","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005045","label":"hypertrophic cardiomyopathy","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005046","label":"immune system disorder","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005047","label":"infertility disorder","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005048","label":"insulinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005052","label":"irritable bowel syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005053","label":"ischemic disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005055","label":"Kaposi's sarcoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005058","label":"leiomyosarcoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005059","label":"leukemia","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005060","label":"liposarcoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005061","label":"lung adenocarcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005062","label":"lymphoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005065","label":"mesothelioma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005068","label":"myocardial infarction","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005070","label":"neoplasm","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005071","label":"neurological disorder","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005072","label":"neuroblastoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005076","label":"periodontitis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005080","label":"portal hypertension","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005081","label":"preeclampsia","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005083","label":"psoriasis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005085","label":"pterygium","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005086","label":"renal cell carcinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005089","label":"sarcoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005090","label":"schizophrenia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005091","label":"severe acute respiratory syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005092","label":"signet ring cell carcinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005093","label":"skin disorder","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005096","label":"squamous cell carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005097","label":"squamous cell lung carcinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005098","label":"stroke disorder","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005099","label":"subarachnoid hemorrhage","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005100","label":"systemic scleroderma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005101","label":"ulcerative colitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005103","label":"atypical lipomatous tumor","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005105","label":"melanoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005106","label":"lipoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005108","label":"viral infectious disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005109","label":"HIV infectious disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005111","label":"Epstein–Barr virus infection","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005112","label":"malignant pleural mesothelioma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005114","label":"pneumococcal infection","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005116","label":"Whipple disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005124","label":"leprosy","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005129","label":"cataract","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005130","label":"celiac disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005132","label":"cytomegalovirus infection","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005133","label":"endometriosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005134","label":"experimental autoimmune encephalomyelitis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005136","label":"malaria","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005138","label":"lung carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005140","label":"ovarian carcinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005146","label":"post-traumatic stress disorder","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005147","label":"type 1 diabetes mellitus","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005148","label":"type 2 diabetes mellitus","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005149","label":"pulmonary hypertension","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005151","label":"endocrine system disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005154","label":"liver disorder","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005155","label":"cirrhosis of liver","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005156","label":"encephalomyelitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005161","label":"human papilloma virus infection","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005164","label":"fibrosarcoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005167","label":"fibroma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005173","label":"actinic keratosis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005178","label":"osteoarthritis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005180","label":"Parkinson's disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005181","label":"chronic progressive external ophthalmoplegia","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005184","label":"pancreatic ductal adenocarcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005191","label":"metastatic melanoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005197","label":"thymus neoplasm","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005201","label":"restrictive cardiomyopathy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005204","label":"primary antiphospholipid syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005207","label":"choriocarcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005208","label":"amelanotic skin melanoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005210","label":"uterine sarcoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005212","label":"rhabdomyosarcoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005223","label":"acute myeloid leukemia with minimal differentiation","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005224","label":"Acute myeloblastic leukemia without maturation","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005231","label":"hepatitis C virus infection","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005233","label":"non-small cell lung carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005235","label":"smoldering plasma cell myeloma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005240","label":"kidney disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005244","label":"peripheral neuropathy","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005249","label":"pneumonia","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005252","label":"heart failure","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005260","label":"autism","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005265","label":"inflammatory bowel disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005266","label":"diabetic retinopathy","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005267","label":"heart disorder","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005269","label":"carotid artery disorder","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005271","label":"allergic disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005272","label":"refractory anemia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005275","label":"lung disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005277","label":"migraine disorder","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005279","label":"pulmonary embolism","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005282","label":"cutaneous lupus erythematosus","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005283","label":"retinal disorder","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005284","label":"chronic progressive multiple sclerosis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005291","label":"brain aneurysm","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005292","label":"colitis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005294","label":"peripheral vascular disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005296","label":"sleep apnea syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005298","label":"osteoporosis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005300","label":"chronic kidney disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005301","label":"multiple sclerosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005306","label":"ankylosing spondylitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005308","label":"ciliopathy","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005310","label":"atrial flutter","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005311","label":"atherosclerosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005312","label":"pouchitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005314","label":"relapsing-remitting multiple sclerosis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005316","label":"bacterial vaginosis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005318","label":"canker sore","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005324","label":"seasonal allergic rhinitis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005328","label":"eye disorder","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005334","label":"Alport syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005335","label":"colorectal neoplasm","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005338","label":"open-angle glaucoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005340","label":"alopecia areata","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005342","label":"IgA glomerulonephritis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005347","label":"hypertriglyceridemia","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005348","label":"keloid","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005351","label":"anorexia nervosa","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005352","label":"conduct disorder","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005354","label":"chronic hepatitis C virus infection","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005355","label":"coronary restenosis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005356","label":"coronary vasospasm","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005357","label":"Creutzfeldt-Jakob disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005359","label":"drug-induced liver injury","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005361","label":"eosinophilic esophagitis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005362","label":"erectile dysfunction","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005364","label":"Graves disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005365","label":"hearing loss disorder","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005366","label":"chronic hepatitis B virus infection","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005369","label":"carcinoid tumor","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005372","label":"male infertility","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005375","label":"nasopharyngeal neoplasm","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005376","label":"membranous glomerulonephritis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005377","label":"nephrotic syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005381","label":"bone disorder","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005382","label":"Paget's disease of bone","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005383","label":"panic disorder","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005385","label":"vascular disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005386","label":"peripheral arterial disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005388","label":"primary biliary cholangitis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005393","label":"gout","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005396","label":"thoracic aortic aneurysm","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005399","label":"venous thromboembolism","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005401","label":"colonic neoplasm","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005402","label":"lymphoid leukemia","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005404","label":"myalgic encephalomeyelitis/chronic fatigue syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005411","label":"gallbladder cancer","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005416","label":"osteoarthritis, knee","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005417","label":"wet macular degeneration","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005420","label":"hypothyroidism","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005440","label":"embryonal carcinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005441","label":"otitis media","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005445","label":"visceral leishmaniasis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005447","label":"testicular cancer","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005453","label":"congenital heart disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005454","label":"lung neuroendocrine neoplasm","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005459","label":"African trypanosomiasis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005462","label":"medulloblastoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005468","label":"hypotensive disorder","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005473","label":"temporomandibular joint disorder","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005475","label":"migraine with aura","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005480","label":"contact dermatitis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005492","label":"urticaria","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005494","label":"triple-negative breast carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005497","label":"bone development disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005498","label":"botulism","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005504","label":"diphtheria","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005508","label":"hereditary multiple exostoses","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005511","label":"Janus kinase-3 deficiency","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005514","label":"microphthalmia","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005517","label":"pharynx cancer","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005520","label":"rickets","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005522","label":"small intestine carcinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005525","label":"T-cell leukemia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005526","label":"tetanus","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005530","label":"opiate dependence","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005538","label":"proctitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005542","label":"acute coronary syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005546","label":"fibromyalgia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005549","label":"renal cell carcinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005550","label":"infectious disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005554","label":"rheumatic disorder","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005556","label":"lupus nephritis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005563","label":"NUT midline carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005565","label":"blastoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005568","label":"cholesterol embolism","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005570","label":"hematopoietic system disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005571","label":"polycythemia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005574","label":"tauopathy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005575","label":"colorectal cancer","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005578","label":"arthritic joint disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005595","label":"laryngeal squamous cell carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005598","label":"dopaminergic neuroblastoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005601","label":"ovarian mucinous adenocarcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005615","label":"plasmacytoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005616","label":"pulmonary mucoepidermoid carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005623","label":"autoimmune thyroid disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005628","label":"male breast carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005629","label":"Acanthamoeba keratitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005631","label":"actinomycosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005632","label":"acute chest syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005648","label":"aortic valve insufficiency","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005649","label":"appendicitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005657","label":"aspergillosis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005665","label":"Bell's palsy","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005674","label":"bone giant cell tumor","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005680","label":"Brill-Zinsser disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005683","label":"brucellosis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005689","label":"cannabis dependence","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005692","label":"cat-scratch disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005697","label":"cerebral toxoplasmosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005708","label":"Colorado tick fever","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005710","label":"composite lymphoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005711","label":"congenital diaphragmatic hernia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005712","label":"congenital nystagmus","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005715","label":"congenital toxoplasmosis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005722","label":"croup","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005723","label":"Cryptococcal meningitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005724","label":"cryptococcosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005725","label":"cyclosporiasis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005736","label":"Eastern equine encephalitis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005737","label":"Ebola hemorrhagic fever","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005744","label":"endodermal sinus tumor","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005749","label":"eosinophilic pneumonia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005764","label":"follicular dendritic cell sarcoma","obsolete":false,"synonyms":[]}
@@ -414,8 +690,11 @@
 {"id":"MONDO:0005784","label":"hemorrhagic fever with renal syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005789","label":"hepatitis D","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005797","label":"HIV wasting syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005798","label":"HIV-associated nephropathy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005801","label":"human T-lymphotropic virus 1 infectious disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005802","label":"hymenolepiasis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005806","label":"hypopharynx cancer","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005812","label":"influenza","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005813","label":"interdigitating dendritic cell sarcoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005817","label":"Klüver–Bucy syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005820","label":"Lassa fever","obsolete":false,"synonyms":[]}
@@ -424,32 +703,46 @@
 {"id":"MONDO:0005827","label":"lipoatrophic diabetes","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005828","label":"listeriosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005835","label":"Lynch syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005836","label":"male reproductive organ cancer","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005838","label":"mansonelliasis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005843","label":"mediastinal cancer","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005846","label":"microsporidiosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005851","label":"Miller Fisher syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005852","label":"mitral valve stenosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005854","label":"mixed connective tissue disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005858","label":"mucinous cystadenocarcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005860","label":"mucormycosis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005866","label":"Mycobacterium avium complex disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005883","label":"ophthalmic herpes zoster","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005885","label":"optic neuritis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005893","label":"islet cell carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005894","label":"paracoccidioidomycosis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005904","label":"pericarditis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005919","label":"placental insufficiency","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005920","label":"Plasmodium falciparum malaria","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005933","label":"pulmonary blastoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005948","label":"Ritter's disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005952","label":"scarlet fever","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0005961","label":"sinusitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005969","label":"St. Louis encephalitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005974","label":"strongyloidiasis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005979","label":"thoracic outlet syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005991","label":"trench fever","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0005992","label":"trichinosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006003","label":"uterine corpus cancer","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006006","label":"verrucous carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006007","label":"vesicoureteral reflux","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006008","label":"vestibular neuritis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006012","label":"viral pneumonia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006015","label":"Waterhouse-Friderichsen syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006033","label":"diffuse midline glioma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006037","label":"hydrolethalus syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006038","label":"indeterminate colitis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006042","label":"meningeal tuberculosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006043","label":"breast metaplastic carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006045","label":"ovarian clear cell adenocarcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006049","label":"papillary lung adenocarcinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006052","label":"pulmonary tuberculosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006076","label":"adrenal gland neuroblastoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006079","label":"ameloblastic carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006081","label":"anal melanoma","obsolete":false,"synonyms":[]}
@@ -476,6 +769,7 @@
 {"id":"MONDO:0006280","label":"lung sclerosing hemangioma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006281","label":"lung signet ring cell carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006283","label":"lymphoepithelioma-like lung carcinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006314","label":"nasal cavity polyp","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006329","label":"esthesioneuroblastoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006335","label":"endometrioid ovary carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006359","label":"neoplasm with perivascular epithelioid cell differentiation","obsolete":false,"synonyms":["PEComa","perivascular epithelioid cell neoplasm","perivascular epithelioid cell tumour","tumor with perivascular epithelioid cell differentiation","tumour with perivascular epithelioid cell differentiation"]}
@@ -491,39 +785,81 @@
 {"id":"MONDO:0006447","label":"testicular germ cell tumor non-seminomatous","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006450","label":"therapy-related myeloid neoplasm","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006455","label":"thymic undifferentiated carcinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006456","label":"thymoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006468","label":"anaplastic thyroid cancer","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006474","label":"transitional cell carcinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006485","label":"uterine carcinosarcoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006491","label":"vulvar lichen sclerosus","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006500","label":"hemangioma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006507","label":"hereditary haemochromatosis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006525","label":"allergic contact dermatitis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006541","label":"epidermolysis bullosa","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006545","label":"erythema multiforme","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006559","label":"hidradenitis suppurativa","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006572","label":"lichen planus","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006594","label":"pemphigus","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006605","label":"scalp dermatosis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006608","label":"seborrheic dermatitis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006625","label":"altitude sickness","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006626","label":"diabetic neuropathy","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006629","label":"osteoarthritis, hip","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006637","label":"acute kidney tubular necrosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006639","label":"adrenal cortex carcinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006640","label":"adrenal gland hyperfunction","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006651","label":"anterior uveitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006657","label":"apparent mineralocorticoid excess syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006662","label":"aseptic meningitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006667","label":"acute biphenotypic leukaemia","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006684","label":"brain edema","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006685","label":"brain hypoxia - ischemia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006687","label":"burning mouth syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006689","label":"carcinoid syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006702","label":"chronic inflammatory demyelinating polyradiculoneuropathy","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006712","label":"corneal edema","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006713","label":"corneal neovascularization","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006719","label":"cystic lymphangioma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006727","label":"diastolic heart failure","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006733","label":"dry eye syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006737","label":"dystocia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006738","label":"eccrine acrospiroma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006739","label":"Ehrlich tumor carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006745","label":"endometrial stromal sarcoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006769","label":"gastroparesis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006774","label":"habitual spontaneous abortion","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006781","label":"Helicobacter pylori infectious disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006786","label":"hepatic vein thrombosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006802","label":"syndrome of Inappropriate antidiuretic hormone secretion","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006804","label":"inflammatory breast carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006806","label":"intermediate uveitis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006810","label":"intracranial hypertension","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006814","label":"iritis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006825","label":"Kuru","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006832","label":"limited scleroderma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006835","label":"minimal change disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006851","label":"meconium aspiration syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006861","label":"myeloid sarcoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006866","label":"neonatal myasthenia gravis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006875","label":"ocular hypertension","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006885","label":"panuveitis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006901","label":"peritoneal neoplasm","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006906","label":"pigmented villonodular synovitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006908","label":"pituitary apoplexy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006913","label":"pneumococcal meningitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006918","label":"posterior uveitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006927","label":"rickettsiosis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006932","label":"pulmonary edema","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006936","label":"pulmonary valve stenosis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006937","label":"pulpitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006950","label":"retinal vasculitis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006951","label":"retinal vein occlusion","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006952","label":"retinopathy of prematurity","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0006955","label":"rheumatic heart disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006976","label":"somatostatinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006980","label":"struma ovarii","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006982","label":"subacute thyroiditis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0006999","label":"dental disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007001","label":"tricuspid valve prolapse","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0007008","label":"uremia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007029","label":"branchiootorenal syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007032","label":"prune belly syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007034","label":"Adams-Oliver syndrome","obsolete":false,"synonyms":[]}
@@ -545,6 +881,7 @@
 {"id":"MONDO:0007072","label":"ADULT syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007073","label":"Hanhart syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007078","label":"Albright's hereditary osteodystrophy","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0007079","label":"alcohol dependence","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007080","label":"glucocorticoid-remediable aldosteronism","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007083","label":"autosomal dominant palmoplantar keratoderma and congenital alopecia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007085","label":"alopecia-epilepsy-pyorrhea-intellectual disability syndrome","obsolete":false,"synonyms":[]}
@@ -576,6 +913,7 @@
 {"id":"MONDO:0007142","label":"Townes-Brocks syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007143","label":"aortic arch anomaly-facial dysmorphism-intellectual disability syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007145","label":"aplasia cutis congenita","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0007147","label":"obstructive sleep apnea syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007154","label":"cerebral arteriovenous malformation","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007160","label":"Stickler syndrome type 1","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007163","label":"episodic ataxia type 2","obsolete":false,"synonyms":[]}
@@ -583,14 +921,17 @@
 {"id":"MONDO:0007165","label":"spastic ataxia 7","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007167","label":"atelosteogenesis type I","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007168","label":"atelosteogenesis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0007172","label":"atrial septal defect 1","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007173","label":"atrial heart septal defect 7","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007174","label":"Lown-Ganong-Levine syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007176","label":"helicoid peripapillary chorioretinal degeneration","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007177","label":"Auriculoosteodysplasia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007178","label":"aurocephalosyndactyly","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0007179","label":"autoimmune disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007180","label":"Axenfeld-Rieger anomaly with partially absent eye muscles, distinctive face, hydrocephaly, and skeletal abnormalities","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007182","label":"Machado-Joseph disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007185","label":"Banki syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0007186","label":"gastroesophageal reflux disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007187","label":"nevoid basal cell carcinoma syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007188","label":"Basilar invagination","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007191","label":"Behçet's disease","obsolete":false,"synonyms":[]}
@@ -643,6 +984,7 @@
 {"id":"MONDO:0007271","label":"familial cutaneous collagenoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007272","label":"hereditary hypercarotenemia and vitamin A deficiency","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007273","label":"pheochromocytoma/paraganglioma syndrome 4","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0007275","label":"carpal tunnel syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007276","label":"cat eye syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007277","label":"cataract-aberrant oral frenula-growth delay syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007279","label":"cataract 7","obsolete":false,"synonyms":[]}
@@ -780,6 +1122,7 @@
 {"id":"MONDO:0007570","label":"Erythema palmare hereditarium","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007571","label":"primary erythermalgia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007574","label":"spinocerebellar ataxia type 34","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0007576","label":"esophageal cancer","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007584","label":"exostoses-anetodermia-brachydactyly type E syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007587","label":"external auditory canal atresia-vertical talus-hypertelorism syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007588","label":"extrasystoles-short stature-hyperpigmentation-microcephaly syndrome","obsolete":false,"synonyms":[]}
@@ -876,6 +1219,7 @@
 {"id":"MONDO:0007819","label":"solitary median maxillary central incisor syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007820","label":"fused mandibular incisors","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007824","label":"incisors, lower central, absence of","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0007827","label":"inclusion body myositis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007836","label":"IVIC Syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007837","label":"Johnson–McMillin syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007838","label":"Jacobsen syndrome","obsolete":false,"synonyms":[]}
@@ -915,6 +1259,7 @@
 {"id":"MONDO:0007899","label":"lichen sclerosus","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007904","label":"median nodule of the upper lip","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007906","label":"familial partial lipodystrophy type 2","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0007915","label":"systemic lupus erythematosus","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007917","label":"lymphedema-cerebral arteriovenous anomaly syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007918","label":"microcephaly lymphoedema chorioretinal dysplasia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007921","label":"yellow nail syndrome","obsolete":false,"synonyms":[]}
@@ -929,9 +1274,11 @@
 {"id":"MONDO:0007946","label":"jaw-winking syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007947","label":"Marfan syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007949","label":"Marshall syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0007950","label":"mastocytosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007953","label":"Binder syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007956","label":"Pai syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007958","label":"familial medullary thyroid carcinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0007959","label":"medulloblastoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007961","label":"megalencephaly","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007963","label":"melanoma, cutaneous malignant, susceptibility to, 1","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0007964","label":"melanoma, cutaneous malignant, susceptibility to, 2","obsolete":false,"synonyms":[]}
@@ -994,6 +1341,7 @@
 {"id":"MONDO:0008108","label":"Oculocerebrocutaneous syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008111","label":"odontoonychodermal syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008113","label":"Schilbach-Rott syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0008114","label":"obsessive-compulsive disorder","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008116","label":"oculopharyngeal muscular dystrophy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008117","label":"Oculopharyngodistal myopathy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008118","label":"Odontoma dysphagia syndrome","obsolete":false,"synonyms":[]}
@@ -1019,11 +1367,13 @@
 {"id":"MONDO:0008156","label":"autosomal dominant osteopetrosis 2","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008157","label":"Buschke–Ollendorff syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008158","label":"acryocystitis-osteopoikilosis syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0008159","label":"postmenopausal osteoporosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008163","label":"otofaciocervical syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008165","label":"Southeast Asian ovalocytosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008168","label":"Ovarian fibroma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008170","label":"ovarian cancer","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008175","label":"Pacman dysplasia","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0008177","label":"extramammary Paget disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008179","label":"paroxysmal extreme pain disorder","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008182","label":"nasopalpebral lipoma-coloboma syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008183","label":"annular pancreas","obsolete":false,"synonyms":[]}
@@ -1040,9 +1390,11 @@
 {"id":"MONDO:0008217","label":"pelvis-shoulder dysplasia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008218","label":"Hailey-Hailey disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008221","label":"prolidase deficiency","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0008223","label":"hypokalemic periodic paralysis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008224","label":"hyperkalemic periodic paralysis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008225","label":"normokalemic periodic paralysis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008228","label":"pernicious anemia","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0008233","label":"pheochromocytoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008234","label":"multiple endocrine neoplasia type 2A","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008237","label":"phocomelia-ectrodactyly-deafness-sinus arrhythmia syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008244","label":"piebaldism","obsolete":false,"synonyms":[]}
@@ -1069,6 +1421,7 @@
 {"id":"MONDO:0008294","label":"acute intermittent porphyria","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008297","label":"variegate porphyria","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008298","label":"postaxial tetramelic oligodactyly","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0008300","label":"Prader-Willi syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008301","label":"Guttmacher syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008303","label":"familial male-limited precocious puberty","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008305","label":"Currarino syndrome","obsolete":false,"synonyms":[]}
@@ -1077,6 +1430,7 @@
 {"id":"MONDO:0008310","label":"progeria","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008311","label":"progeria-short stature-pigmented nevi syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008312","label":"progenism","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0008315","label":"prostate cancer","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008318","label":"Proteus syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008319","label":"erythropoietic protoporphyria","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008322","label":"pseudoachondroplasia","obsolete":false,"synonyms":[]}
@@ -1094,10 +1448,14 @@
 {"id":"MONDO:0008353","label":"Pruritic urticarial papules and plaques of pregnancy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008358","label":"radial ray hypoplasia-choanal atresia syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008359","label":"radio-renal syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0008364","label":"Raynaud disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008365","label":"recombinant 8 syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008370","label":"reticular dystrophy of retinal pigment epithelium","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008373","label":"retinal arterial tortuosity","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0008375","label":"retinal detachment","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0008380","label":"retinoblastoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008381","label":"dominant pericentral pigmentary retinopathy","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0008383","label":"rheumatoid arthritis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008387","label":"ring dermoid of cornea","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008388","label":"Pili annulati","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008391","label":"Robinow-Sorauf syndrome","obsolete":false,"synonyms":[]}
@@ -1152,6 +1510,7 @@
 {"id":"MONDO:0008487","label":"polyendocrine metabolic ovarian syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008488","label":"Steinfeld syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008490","label":"otospondylomegaepiphyseal dysplasia, autosomal dominant","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0008491","label":"stiff-person syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008493","label":"overhydrated hereditary stomatocytosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008494","label":"hereditary cryohydrocytosis with normal stomatin","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008495","label":"platelet storage pool deficiency","obsolete":false,"synonyms":[]}
@@ -1185,11 +1544,14 @@
 {"id":"MONDO:0008562","label":"thumb deformity-alopecia-pigmentation anomaly syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008563","label":"thumb stiffness-brachydactyly-intellectual disability syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008564","label":"DiGeorge syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0008575","label":"nicotine dependence","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0008585","label":"HELLP syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008588","label":"geniospasm","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008591","label":"tremor-nystagmus-duodenal ulcer syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008598","label":"trichodysplasia-xeroderma syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008599","label":"trigeminal neuralgia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008606","label":"Say-Field-Coldwell syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0008608","label":"Down syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008610","label":"tritanopia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008611","label":"humerus trochlea aplasia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008618","label":"Reinhardt-Pfeiffer mesomelic dysplasia","obsolete":false,"synonyms":[]}
@@ -1197,6 +1559,7 @@
 {"id":"MONDO:0008620","label":"upper limb mesomelic dysplasia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008621","label":"uncombable hair syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008622","label":"tricho-retino-dento-digital syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0008627","label":"ureter cancer","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008633","label":"Muckle-Wells syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008636","label":"OHVIRA","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008637","label":"bifid uvula","obsolete":false,"synonyms":[]}
@@ -1212,6 +1575,7 @@
 {"id":"MONDO:0008663","label":"snowflake vitreoretinal degeneration","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008664","label":"autosomal dominant neovascular inflammatory vitreoretinopathy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008665","label":"ptosis-vocal cord paralysis syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0008667","label":"von Hippel-Lindau disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008668","label":"von Willebrand's disease 1","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008670","label":"Waardenburg syndrome type 1","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0008672","label":"Watson syndrome","obsolete":false,"synonyms":[]}
@@ -1600,6 +1964,7 @@
 {"id":"MONDO:0009344","label":"Hirschsprung disease-nail hypoplasia-dysmorphism syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0009345","label":"histidinemia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0009346","label":"histidinuria due to a renal tubular defect","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0009348","label":"classic Hodgkin lymphoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0009350","label":"Holzgreve-Wagner-Rehder Syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0009351","label":"homocarnosinosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0009353","label":"methylenetetrahydrofolate reductase deficiency","obsolete":false,"synonyms":[]}
@@ -1633,6 +1998,7 @@
 {"id":"MONDO:0009405","label":"cervical hypertrichosis-peripheral neuropathy syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0009406","label":"Cantú syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0009411","label":"autoimmune polyendocrine syndrome type 1","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0009412","label":"scurvy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0009416","label":"hypoinsulinemic hypoglycemia and body hemihypertrophy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0009417","label":"hypergonadotropic hypogonadism-cataract syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0009420","label":"primary hypergonadotropic hypogonadism-partial alopecia syndrome","obsolete":false,"synonyms":[]}
@@ -1654,6 +2020,7 @@
 {"id":"MONDO:0009461","label":"spermatogenic failure 5","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0009465","label":"multiple intestinal atresia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0009467","label":"natal teeth-intestinal pseudoobstruction-patent ductus syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0009468","label":"pseudotumor cerebri","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0009469","label":"benign recurrent intrahepatic cholestasis 1","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0009470","label":"Baraitser-Winter syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0009473","label":"isotretinoin-like syndrome","obsolete":false,"synonyms":[]}
@@ -1678,6 +2045,7 @@
 {"id":"MONDO:0009504","label":"mitochondrial DNA depletion syndrome 9","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0009506","label":"Neutrophil-specific granule deficiency","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0009507","label":"Lambert syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0009509","label":"Landau-Kleffner syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0009510","label":"Laron syndrome with immunodeficiency","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0009511","label":"Larsen-like syndrome B3GAT3 type","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0009512","label":"lethal Larsen-like syndrome","obsolete":false,"synonyms":[]}
@@ -1794,6 +2162,7 @@
 {"id":"MONDO:0009692","label":"myelofibrosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0009693","label":"plasma cell myeloma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0009694","label":"Myeloperoxidase deficiency","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0009696","label":"juvenile myoclonic epilepsy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0009697","label":"Lafora disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0009700","label":"Carey Fineman Ziter syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0009705","label":"carnitine palmitoyltransferase I deficiency","obsolete":false,"synonyms":[]}
@@ -2234,6 +2603,7 @@
 {"id":"MONDO:0010590","label":"FG syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0010591","label":"fingerprint body myopathy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0010592","label":"focal dermal hypoplasia","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0010602","label":"hemophilia A","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0010604","label":"hemophilia B","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0010610","label":"holoprosencephaly-hypokinesia-congenital contractures syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0010611","label":"hydrocephalus with stenosis of the aqueduct of sylvius","obsolete":false,"synonyms":[]}
@@ -2294,6 +2664,7 @@
 {"id":"MONDO:0010721","label":"histoplasmosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0010722","label":"X-linked retinal dysplasia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0010725","label":"X-linked retinoschisis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0010726","label":"Rett syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0010729","label":"X-linked intellectual disability, Schimke type","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0010731","label":"Simpson-Golabi-Behmel syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0010732","label":"spastic paraparesis-deafness syndrome","obsolete":false,"synonyms":[]}
@@ -2329,6 +2700,7 @@
 {"id":"MONDO:0010803","label":"Eiken syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0010808","label":"fatal insomnia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0010809","label":"familial chronic myelocytic leukemia-like syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0010811","label":"benign prostatic hyperplasia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0010813","label":"pancreatic beta cell agenesis with neonatal diabetes mellitus","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0010814","label":"chondrodysplasia-pseudohermaphroditism syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0010816","label":"Qazi Markouizos syndrome","obsolete":false,"synonyms":[]}
@@ -2336,6 +2708,7 @@
 {"id":"MONDO:0010823","label":"rhizomelic chondrodysplasia punctata type 3","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0010824","label":"disorder of sex development-intellectual disability syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0010825","label":"atrioventricular defect-blepharophimosis-radial and anal defect syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0010826","label":"childhood absence epilepsy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0010829","label":"Cerebral autosomal recessive arteriopathy with subcortical infarcts and leukoencephalopathy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0010830","label":"neuronal ceroid lipofuscinosis 8","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0010831","label":"familial caudal dysgenesis","obsolete":false,"synonyms":[]}
@@ -2569,10 +2942,12 @@
 {"id":"MONDO:0011424","label":"Carney's triad","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011426","label":"aceruloplasminemia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011428","label":"ectrodactyly, ectodermal dysplasia, and cleft lip-palate syndrome 3","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0011429","label":"juvenile idiopathic arthritis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011431","label":"MASS syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011432","label":"blepharophimosis-intellectual disability syndrome, Verloes type","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011436","label":"autosomal recessive distal spinal muscular atrophy 1","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011439","label":"spinocerebellar ataxia type 12","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0011441","label":"complex regional pain syndrome type 1","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011445","label":"hereditary spastic paraplegia 11","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011448","label":"familial partial lipodystrophy type 3","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011449","label":"Salla disease","obsolete":false,"synonyms":[]}
@@ -2623,6 +2998,7 @@
 {"id":"MONDO:0011555","label":"radio-ulnar synostosis-amegakaryocytic thrombocytopenia syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011559","label":"benign recurrent intrahepatic cholestasis 2","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011561","label":"Alzheimer disease 6","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0011565","label":"metabolic syndrome X","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011569","label":"Charcot-Marie-Tooth disease type 2B1","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011570","label":"Charcot-Marie-Tooth disease type 2B2","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011575","label":"Cerebrooculonasal syndrome","obsolete":false,"synonyms":[]}
@@ -2681,6 +3057,7 @@
 {"id":"MONDO:0011723","label":"hemifacial myohyperplasia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011724","label":"encephalopathy due to GLUT1 deficiency","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011725","label":"Crigler-Najjar syndrome type 2","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0011728","label":"benign essential blepharospasm","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011730","label":"fumarase deficiency","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011731","label":"glucose-galactose malabsorption","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011732","label":"familial digital arthropathy-brachydactyly","obsolete":false,"synonyms":[]}
@@ -2695,6 +3072,7 @@
 {"id":"MONDO:0011765","label":"multiple epiphyseal dysplasia 5","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011771","label":"distal spinal muscular atrophy type 3","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011774","label":"autosomal recessive nonsyndromic deafness 30","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0011776","label":"CINCA syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011777","label":"Alzheimer disease 8","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011781","label":"spinocerebellar ataxia type 17","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011785","label":"hereditary spastic paraplegia 19","obsolete":false,"synonyms":[]}
@@ -2730,6 +3108,7 @@
 {"id":"MONDO:0011842","label":"GRN-related frontotemporal lobar degeneration with Tdp43 inclusions","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011843","label":"hypertrophic cardiomyopathy 25","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011844","label":"myoclonic dystonia 15","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0011849","label":"psoriatic arthritis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011855","label":"granular corneal dystrophy type II","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011856","label":"spondylometaphyseal dysplasia-bowed forearms-facial dysmorphism syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011857","label":"familial atrial fibrillation","obsolete":false,"synonyms":[]}
@@ -2765,6 +3144,7 @@
 {"id":"MONDO:0011911","label":"cranio–lenticulo–sutural dysplasia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011913","label":"Alzheimer disease 3","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011916","label":"Charcot-Marie-Tooth disease axonal type 2K","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0011918","label":"anxiety","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011919","label":"autoimmune disease, susceptibility to, 1","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011922","label":"adult idiopathic neutropenia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0011927","label":"tufted angioma","obsolete":false,"synonyms":[]}
@@ -3252,6 +3632,7 @@
 {"id":"MONDO:0013273","label":"chromosome 16p13.3 duplication syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0013275","label":"congenital nonspherocytic hemolytic anemia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0013276","label":"Reynolds syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0013280","label":"myxoid liposarcoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0013282","label":"alpha-1-antitrypsin deficiency","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0013291","label":"glycogen storage disease XV","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0013292","label":"chromosome 4q21 deletion syndrome","obsolete":false,"synonyms":[]}
@@ -3369,6 +3750,7 @@
 {"id":"MONDO:0013596","label":"nonsyndromic congenital nail disorder 10","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0013597","label":"platelet-type bleeding disorder 14","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0013598","label":"myostatin-related muscle hypertrophy","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0013600","label":"insomnia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0013606","label":"Hermansky-Pudlak syndrome 9","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0013607","label":"MonoMAC","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0013614","label":"hypertelorism-preauricular sinus-punctual pits-deafness syndrome","obsolete":false,"synonyms":[]}
@@ -3434,6 +3816,7 @@
 {"id":"MONDO:0013781","label":"pseudohypoaldosteronism type 2D","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0013782","label":"pseudohypoaldosteronism type 2E","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0013784","label":"lethal neonatal spasticity-epileptic encephalopathy syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0013792","label":"intracerebral hemorrhage","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0013796","label":"chromosome 17q12 duplication syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0013797","label":"chromosome 17q12 deletion syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0013799","label":"Efavirenz, poor metabolism of","obsolete":false,"synonyms":[]}
@@ -3847,6 +4230,7 @@
 {"id":"MONDO:0014944","label":"short stature-brachydactyly-obesity-global developmental delay syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0014952","label":"intellectual disability-epilepsy-extrapyramidal syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0014958","label":"Harel-Yoon syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0014960","label":"encephalopathy, progressive, early-onset, with brain edema and/or leukoencephalopathy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0014969","label":"isolated sedoheptulokinase deficiency","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0014975","label":"spastic paraplegia 78, autosomal recessive; SPG78","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0014976","label":"lethal left ventricular non-compaction-seizures-hypotonia-cataract-developmental delay syndrome","obsolete":false,"synonyms":[]}
@@ -4041,6 +4425,7 @@
 {"id":"MONDO:0015249","label":"mitral atresia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015250","label":"spinal atrophy-ophthalmoplegia-pyramidal syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015252","label":"Bd syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0015253","label":"Diamond-Blackfan anemia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015255","label":"blepharophimosis-radioulnar synostosis syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015256","label":"blepharoptosis-cleft palate-ectrodactyly-dental anomalies syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015257","label":"sinoatrial block","obsolete":false,"synonyms":[]}
@@ -4210,6 +4595,7 @@
 {"id":"MONDO:0015454","label":"multiple carboxylase deficiency","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015457","label":"corpus callosum agenesis-double urinary collecting system syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015458","label":"intellectual disability-hypoplastic corpus callosum-preauricular tag syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0015459","label":"nasopharyngeal carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015461","label":"short rib – polydactyly syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015462","label":"thin ribs-tubular bones-dysmorphism syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015463","label":"craniodigital syndrome-intellectual disability syndrome","obsolete":false,"synonyms":[]}
@@ -4235,6 +4621,7 @@
 {"id":"MONDO:0015489","label":"predominantly medium-vessel vasculitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015490","label":"microvasculitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015491","label":"immune complex mediated vasculitis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0015492","label":"anti-neutrophil cytoplasmic antibody-associated vasculitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015493","label":"lipoatrophy with diabetes, leukomelanodermic papules, liver steatosis, and hypertrophic cardiomyopathy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015495","label":"otomandibular dysplasia associated with monogenic syndromes","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015496","label":"macroglossia","obsolete":false,"synonyms":[]}
@@ -4275,6 +4662,7 @@
 {"id":"MONDO:0015537","label":"Necrobiotic xanthogranuloma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015538","label":"Indeterminate cell histiocytosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015539","label":"Progressive nodular histiocytosis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0015540","label":"hemophagocytic syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015542","label":"secondary hemophagocytic lymphohistiocytosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015543","label":"hemophagocytic syndrome associated with an infection","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015544","label":"acquired hemophagocytic lymphohistiocytosis associated with malignant disease","obsolete":false,"synonyms":[]}
@@ -4349,6 +4737,7 @@
 {"id":"MONDO:0015623","label":"cavitary myiasis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015624","label":"diazoxide-sensitive diffuse hyperinsulinism","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015625","label":"diazoxide-resistant diffuse hyperinsulinism","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0015626","label":"Charcot-Marie-Tooth disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015627","label":"multiple epiphyseal dysplasia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015628","label":"von willebrand disease type 2A","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015629","label":"von willebrand disease type 2B","obsolete":false,"synonyms":[]}
@@ -4399,6 +4788,7 @@
 {"id":"MONDO:0015688","label":"myeloid neoplasms associated with eosinophilia and abnormality of PDGFRA, PDGFRB or FGFR1","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015689","label":"myeloid neoplasm associated with PDGFRA rearrangement","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015690","label":"myeloid neoplasms associated with PDGFRB rearrangement","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0015691","label":"hypereosinophilic syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015692","label":"refractory anemia with excess blasts in transformation","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015695","label":"combined immunodeficiency due to CRAC channel dysfunction","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015697","label":"immunoglobulin heavy chain deficiency","obsolete":false,"synonyms":[]}
@@ -4457,6 +4847,7 @@
 {"id":"MONDO:0015756","label":"myeloid hemopathy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015757","label":"lymphoid hemopathy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015759","label":"B-cell non-Hodgkin lymphoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0015760","label":"T-cell non-Hodgkin lymphoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015761","label":"trisomy 10p","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015763","label":"mosaic trisomy 2","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015764","label":"mosaic trisomy 20","obsolete":false,"synonyms":[]}
@@ -4576,6 +4967,7 @@
 {"id":"MONDO:0015906","label":"hypergonadotropic hypogonadism","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015907","label":"epimetaphyseal skeletal dysplasia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015908","label":"chromoblastomycosis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0015909","label":"aplastic anemia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015910","label":"congenital hemolytic anemia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015911","label":"Acquired hemolytic anemia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015913","label":"rare thrombotic disease of hematologic origin","obsolete":false,"synonyms":[]}
@@ -4588,6 +4980,7 @@
 {"id":"MONDO:0015921","label":"ARX-related epileptic encephalopathy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015922","label":"channelopathy with epilepsy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015923","label":"acquired peripheral neuropathy","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0015924","label":"pulmonary arterial hypertension","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015925","label":"interstitial lung disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015927","label":"idiopathic eosinophilic pneumonia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015928","label":"secondary interstitial lung disease in childhood and adulthood associated with a connective tissue disease","obsolete":false,"synonyms":[]}
@@ -4633,6 +5026,7 @@
 {"id":"MONDO:0015971","label":"rare genetic adrenal disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015972","label":"congenital anemia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015973","label":"rare genetic coagulation disorder","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0015974","label":"severe combined immunodeficiency","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015975","label":"hyper-IgM syndrome with susceptibility to opportunistic infections","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015977","label":"agammaglobulinemia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0015978","label":"functional neutrophil defect","obsolete":false,"synonyms":[]}
@@ -4847,6 +5241,7 @@
 {"id":"MONDO:0016223","label":"infantile hemangioma of rare localization","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016224","label":"autosomal dominant proximal spinal muscular atrophy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016225","label":"specific learning disability","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0016226","label":"specific language disorder","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016227","label":"episodic ataxia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016229","label":"genetic vascular anomaly","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016230","label":"simple vascular malformation","obsolete":false,"synonyms":[]}
@@ -4872,6 +5267,7 @@
 {"id":"MONDO:0016260","label":"uterine corpus rhabdomyosarcoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016262","label":"uterus leiomyosarcoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016263","label":"primitive neuroectodermal tumor of the corpus uteri","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0016264","label":"autoimmune hepatitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016266","label":"squamous cell carcinoma of the corpus uteri","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016267","label":"undifferentiated carcinoma of the corpus uteri","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016268","label":"papillary carcinoma of the corpus uteri","obsolete":false,"synonyms":[]}
@@ -4959,6 +5355,7 @@
 {"id":"MONDO:0016363","label":"rare hereditary hemochromatosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016364","label":"Joubert syndrome with ocular defect","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016365","label":"familial primary hyperparathyroidism","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0016367","label":"dermatomyositis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016368","label":"Rothmund-Thomson syndrome type 1","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016369","label":"Rothmund-Thomson syndrome type 2","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016370","label":"Marchiafava-Bignami disease","obsolete":false,"synonyms":[]}
@@ -5055,6 +5452,7 @@
 {"id":"MONDO:0016468","label":"toxin-mediated infectious botulism","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016469","label":"Ehlers-Danlos syndrome, vascular-like type","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016470","label":"Ehlers-Danlos/osteogenesis imperfecta syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0016471","label":"pachyonychia congenita","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016472","label":"dracunculiasis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016473","label":"rhabdoid tumor predisposition syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016475","label":"Beckwith-Wiedemann syndrome due to imprinting defect of 11p15","obsolete":false,"synonyms":[]}
@@ -5102,7 +5500,9 @@
 {"id":"MONDO:0016528","label":"Limb body wall complex","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016529","label":"double urethra","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016530","label":"laryngocele","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0016532","label":"Lennox-Gastaut syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016536","label":"autosomal recessive lymphoproliferative disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0016537","label":"lymphoproliferative syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016539","label":"atypical hypotonia-cystinuria syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016541","label":"acquired secondary polycythemia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016542","label":"immune dysregulation-inflammatory bowel disease-arthritis-recurrent infections syndrome","obsolete":false,"synonyms":[]}
@@ -5122,6 +5522,7 @@
 {"id":"MONDO:0016581","label":"conotruncal heart malformations","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016583","label":"familial intestinal malrotation-facial anomalies syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016584","label":"mandibuloacral dysplasia","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0016586","label":"systemic mastocytosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016587","label":"arrhythmogenic right ventricular cardiomyopathy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016588","label":"Acrodynia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016589","label":"progressive cerebello-cerebral atrophy","obsolete":false,"synonyms":[]}
@@ -5142,6 +5543,7 @@
 {"id":"MONDO:0016623","label":"deficiency anemia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016638","label":"hypodysfibrinogenemia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016641","label":"Hecht-Scott syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0016642","label":"meningioma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016644","label":"logopenic progressive aphasia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016646","label":"autosomal dominant optic atrophy and peripheral neuropathy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016647","label":"autosomal recessive Stickler syndrome","obsolete":false,"synonyms":[]}
@@ -5167,7 +5569,9 @@
 {"id":"MONDO:0016691","label":"pilocytic astrocytoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016692","label":"pilomyxoid astrocytoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016693","label":"subependymal giant cell astrocytoma","obsolete":false,"synonyms":["subependymal giant cell astrocytoma (morphologic abnormality)","SEGA","subependymal giant cell astrocytic neoplasm","subependymal giant cell astrocytic tumor","subependymal giant cell astrocytic tumour"]}
+{"id":"MONDO:0016695","label":"oligodendroglioma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016696","label":"anaplastic oligodendroglioma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0016698","label":"ependymoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016699","label":"myxopapillary ependymoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016700","label":"anaplastic ependymoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016701","label":"mixed oligodendroglioma-astrocytoma","obsolete":false,"synonyms":[]}
@@ -5324,6 +5728,7 @@
 {"id":"MONDO:0016979","label":"MRCS syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016980","label":"ATR-X-related syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016981","label":"infantile spams-psychomotor retardation-progressive brain atrophy-basal ganglia disease syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0016982","label":"angiosarcoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016983","label":"Bartter syndrome with hypocalcemia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016984","label":"nevus of Ota","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0016986","label":"congenital smooth muscle hamartoma","obsolete":false,"synonyms":[]}
@@ -5571,6 +5976,7 @@
 {"id":"MONDO:0017250","label":"congenital pulmonary airway malformation type 2","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0017251","label":"congenital pulmonary airway malformation type 3","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0017252","label":"congenital pulmonary airway malformation type 4","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0017255","label":"panuveitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0017256","label":"idiopathic anterior uveitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0017257","label":"idiopathic posterior uveitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0017258","label":"idiopathic panuveitis","obsolete":false,"synonyms":[]}
@@ -6110,6 +6516,7 @@
 {"id":"MONDO:0017848","label":"partial deletion of the short arm of chromosome 12","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0017849","label":"Siegler-Brewer-Carey syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0017852","label":"infantile spasms-broad thumbs syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0017853","label":"hypersensitivity pneumonitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0017855","label":"T-B- severe combined immunodeficiency","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0017856","label":"X-linked spasticity-intellectual disability-epilepsy syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0017857","label":"spina bifida-hypospadias syndrome","obsolete":false,"synonyms":[]}
@@ -6229,6 +6636,7 @@
 {"id":"MONDO:0017984","label":"familial lambdoid synostosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0017985","label":"radioulnar synostosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0017986","label":"disorder of plasmalogens biosynthesis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0017987","label":"syringomyelia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0017988","label":"multifocal atrial tachycardia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0017989","label":"junctional ectopic tachycardia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0017991","label":"Takayasu's arteritis","obsolete":false,"synonyms":[]}
@@ -6306,6 +6714,7 @@
 {"id":"MONDO:0018071","label":"Edwards syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018072","label":"persistent truncus arteriosus","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018075","label":"neural tube defect","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0018076","label":"tuberculosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018078","label":"soft-tissue sarcoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018079","label":"thymus epithelial tumor","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018080","label":"germ cell tumor","obsolete":false,"synonyms":[]}
@@ -6314,11 +6723,13 @@
 {"id":"MONDO:0018084","label":"arrhythmogenic right ventricular dysplasia 1","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018086","label":"keratosis pilaris atrophicans faciei","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018087","label":"viral hemorrhagic fever","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0018088","label":"familial Mediterranean fever","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018090","label":"double outlet left ventricle","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018091","label":"microcephaly-brachydactyly-kyphoscoliosis syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018092","label":"Vogt–Koyanagi–Harada syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018093","label":"arbovirosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018095","label":"Weaver-Williams syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0018097","label":"infantile spasms","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018098","label":"autosomal dominant limb-girdle muscular dystrophy type 1E","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018100","label":"primary hypomagnesemia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018103","label":"folliculitis decalvans","obsolete":false,"synonyms":[]}
@@ -6426,6 +6837,7 @@
 {"id":"MONDO:0018225","label":"ALK+ large B-cell lymphoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018226","label":"infantile epileptic-dyskinetic encephalopathy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018228","label":"bipartite talus","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0018229","label":"Stevens-Johnson syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018230","label":"primary bone dysplasia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018231","label":"primary bone dysplasia with progressive ossification of skin, skeletal muscle, fascia, tendons and ligaments","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018232","label":"primary bone dysplasia with micromelia","obsolete":false,"synonyms":[]}
@@ -6495,6 +6907,7 @@
 {"id":"MONDO:0018298","label":"multicentric osteolysis-nodulosis-arthropathy spectrum","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018299","label":"sphingolipidosis with epilepsy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018300","label":"Familial hyperaldosteronism","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0018301","label":"interstitial cystitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018302","label":"acquired kinky hair syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018303","label":"generalized isolated dystonia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018304","label":"Schnitzler syndrome","obsolete":false,"synonyms":[]}
@@ -6502,6 +6915,7 @@
 {"id":"MONDO:0018307","label":"neurodegeneration with brain iron accumulation","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018308","label":"liver mesenchymal hamartoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018311","label":"acromelanosis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0018312","label":"histoplasmosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018314","label":"infantile-onset mesial temporal lobe epilepsy with severe cognitive regression","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018315","label":"X-linked osteoporosis with fractures","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018316","label":"fatal post-viral neurodegenerative disorder","obsolete":false,"synonyms":[]}
@@ -6648,6 +7062,7 @@
 {"id":"MONDO:0018475","label":"PRKAR1B-related neurodegenerative dementia with intermediate filaments","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018476","label":"dystonia-aphonia syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018477","label":"kernicterus","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0018479","label":"congenital adrenal hyperplasia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018480","label":"carcinoma of esophagus, salivary gland type","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018481","label":"undifferentiated carcinoma of esophagus","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018483","label":"secondary pulmonary alveolar proteinosis","obsolete":false,"synonyms":[]}
@@ -6688,6 +7103,7 @@
 {"id":"MONDO:0018528","label":"congenital myopathy with myasthenic-like onset","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018529","label":"qualitative or quantitative defects of Torsin-1A-interacting protein 1","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018530","label":"rare epithelial tumor of liver and intrahepatic biliary tract","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0018531","label":"carcinoma of liver and intrahepatic biliary tract","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018532","label":"adenocarcinoma of liver and intrahepatic biliary tract","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018533","label":"undifferentiated carcinoma of liver and intrahepatic biliary tract","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018534","label":"squamous cell carcinoma of liver and intrahepatic biliary tract","obsolete":false,"synonyms":[]}
@@ -6991,6 +7407,7 @@
 {"id":"MONDO:0018879","label":"Lichen planopilaris","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018880","label":"rare teratologic disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018881","label":"myelodysplastic syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0018882","label":"vasculitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018884","label":"Roch-Leri mesosomatous lipomatosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018885","label":"orbital leiomyoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018889","label":"hyaline body myopathy","obsolete":false,"synonyms":[]}
@@ -7005,7 +7422,10 @@
 {"id":"MONDO:0018902","label":"hepatocellular adenoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018903","label":"sarcocystosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018905","label":"diffuse large B-cell lymphoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0018906","label":"follicular lymphoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0018908","label":"non-Hodgkin lymphoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018910","label":"oculocutaneous albinism","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0018912","label":"Cushing syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018913","label":"malakoplakia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018914","label":"hypotrichosis simplex","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018918","label":"carcinoma of gallbladder and extrahepatic biliary tract","obsolete":false,"synonyms":[]}
@@ -7026,6 +7446,7 @@
 {"id":"MONDO:0018941","label":"furuncular myiasis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018942","label":"macrophagic myofasciitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018943","label":"myofibrillar myopathy","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0018944","label":"gestational trophoblastic neoplasm","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018945","label":"McLeod syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018946","label":"rhombencephalosynapsis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018948","label":"multiminicore myopathy","obsolete":false,"synonyms":[]}
@@ -7046,6 +7467,7 @@
 {"id":"MONDO:0018971","label":"oxycephaly","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018972","label":"rare epithelial tumor of stomach","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018974","label":"paraneoplastic pemphigus","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0018975","label":"neurofibromatosis type 1","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018976","label":"Schisis association","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018977","label":"Anti-MAG peripheral neuropathy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0018978","label":"Mediastinal fibrosis","obsolete":false,"synonyms":[]}
@@ -7065,6 +7487,7 @@
 {"id":"MONDO:0018999","label":"LCAT deficiency","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019000","label":"Tarlov cyst","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019003","label":"multiple endocrine neoplasia type 2","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0019004","label":"kidney Wilms tumor","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019006","label":"familial idiopathic steroid-resistant nephrotic syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019007","label":"vaginal atresia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019009","label":"focal cortical dysplasia","obsolete":false,"synonyms":[]}
@@ -7076,6 +7499,7 @@
 {"id":"MONDO:0019016","label":"maternally-inherited progressive external ophthalmoplegia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019017","label":"short fifth metacarpals-insulin resistance syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019018","label":"takotsubo cardiomyopathy","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0019019","label":"osteogenesis imperfecta","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019020","label":"PANDAS","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019022","label":"sensorineural hearing loss-early graying-essential tremor syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019025","label":"extracutaneous mastocytoma","obsolete":false,"synonyms":[]}
@@ -7104,6 +7528,7 @@
 {"id":"MONDO:0019061","label":"rare parathyroid disease and phosphocalcic metabolism anomaly","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019062","label":"rare infectious disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019064","label":"hereditary spastic paraplegia","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0019065","label":"amyloidosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019066","label":"syndrome with brachydactyly","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019067","label":"idiopathic steroid-sensitive nephrotic syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019068","label":"congenital membranous nephropathy due to maternal anti-neutral endopeptidase alloimmunization","obsolete":false,"synonyms":[]}
@@ -7117,6 +7542,7 @@
 {"id":"MONDO:0019083","label":"Leigh syndrome with cardiomyopathy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019084","label":"Radiation proctitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019085","label":"vernal conjunctivitis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0019087","label":"cholangiocarcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019088","label":"post-transplant lymphoproliferative disorder","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019089","label":"adult acute respiratory distress syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019091","label":"bronchopulmonary dysplasia","obsolete":false,"synonyms":[]}
@@ -7142,6 +7568,7 @@
 {"id":"MONDO:0019118","label":"fundus dystrophy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019119","label":"muscular channelopathy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019120","label":"Pili bifurcati","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0019121","label":"pneumocystosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019122","label":"Loeffler syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019123","label":"continuous spikes and waves during sleep","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019124","label":"microscopic polyangiitis","obsolete":false,"synonyms":[]}
@@ -7180,6 +7607,7 @@
 {"id":"MONDO:0019165","label":"central precocious puberty","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019167","label":"Henoch-Schoenlein purpura","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019168","label":"pyomyositis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0019171","label":"familial long QT syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019173","label":"rabies","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019174","label":"infantile Refsum disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019175","label":"Primary lymphedema","obsolete":false,"synonyms":[]}
@@ -7201,12 +7629,14 @@
 {"id":"MONDO:0019197","label":"folinic acid-responsive seizures","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019198","label":"sympathetic ophthalmia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019199","label":"Interstitial granulomatous dermatitis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0019200","label":"retinitis pigmentosa","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019202","label":"myxofibrosarcoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019204","label":"Respiratory bronchiolitis interstitial lung disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019205","label":"trichodysplasia-amelogenesis imperfecta syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019206","label":"sparse hair-short stature-skin anomalies syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019207","label":"DEND syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019208","label":"Bickerstaff's encephalitis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0019209","label":"Japanese encephalitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019210","label":"Merkel cell carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019215","label":"classic organic aciduria","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019216","label":"amino acid transport disorder","obsolete":false,"synonyms":[]}
@@ -7279,6 +7709,7 @@
 {"id":"MONDO:0019294","label":"mixed dermis disorder","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019295","label":"other dermis disorder","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019296","label":"subcutaneous tissue disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0019297","label":"lymphedema","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019300","label":"skin tumor or hamartoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019301","label":"metabolic skin disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019302","label":"mucopolysaccharidosis with skin involvement","obsolete":false,"synonyms":[]}
@@ -7312,12 +7743,14 @@
 {"id":"MONDO:0019335","label":"mild hyperphenylalaninemia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019336","label":"Gardner's syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019337","label":"bullous skin disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0019338","label":"sarcoidosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019339","label":"XYY syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019340","label":"scleroderma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019344","label":"antisynthetase syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019345","label":"shigellosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019348","label":"Ehlers-Danlos syndrome with periventricular heterotopia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019354","label":"Stickler syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0019355","label":"adult-onset Still disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019356","label":"urogenital tract malformation","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019357","label":"congenital narrowing of cervical spinal canal","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019358","label":"encephalopathy due to sulfite oxidase deficiency","obsolete":false,"synonyms":[]}
@@ -7328,6 +7761,7 @@
 {"id":"MONDO:0019369","label":"complex regional pain syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019370","label":"vulvovaginal gingival syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019371","label":"narcolepsy without cataplexy","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0019373","label":"desmoplastic small round cell tumor","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019374","label":"CAMOS syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019375","label":"megalencephaly-polymicrogyria-postaxial polydactyly-hydrocephalus syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019377","label":"Mycoplasma encephalitis","obsolete":false,"synonyms":[]}
@@ -7387,6 +7821,7 @@
 {"id":"MONDO:0019439","label":"AA amyloidosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019440","label":"Haemodialysis-associated amyloidosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019441","label":"Familial amyloid cardiomyopathy","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0019444","label":"trichinellosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019445","label":"trichofolliculoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019446","label":"Localized lichen myxedematosus","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019447","label":"Atypical lichen myxedematosus","obsolete":false,"synonyms":[]}
@@ -7427,6 +7862,7 @@
 {"id":"MONDO:0019492","label":"aggressive fibromatosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019493","label":"primary adult heart tumor","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019494","label":"pediatric cardiac tumors","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0019496","label":"neuroendocrine neoplasm","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019497","label":"nonsyndromic deafness","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019498","label":"tungiasis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019500","label":"extragonadal teratoma","obsolete":false,"synonyms":[]}
@@ -7476,6 +7912,7 @@
 {"id":"MONDO:0019558","label":"discoid lupus erythematosus","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019560","label":"Tumid lupus erythematosus","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019561","label":"lupus erythematosus panniculitis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0019562","label":"localized scleroderma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019563","label":"CREST syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019566","label":"Klippel–Trénaunay–Weber syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019567","label":"type I Ehlers-Danlos syndrome","obsolete":false,"synonyms":[]}
@@ -7666,7 +8103,9 @@
 {"id":"MONDO:0019777","label":"Carpenter-Waziri syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019779","label":"Renier-Gabreels-Jasper syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019780","label":"Anotia","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0019781","label":"astrocytoma (excluding glioblastoma)","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019782","label":"humero-ulnar synostosis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0019783","label":"neovascular glaucoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019784","label":"12q14 microdeletion syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019786","label":"severe intellectual disability-epilepsy-anal anomalies-distal phalangeal hypoplasia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0019787","label":"autoimmune enteropathy","obsolete":false,"synonyms":[]}
@@ -7923,6 +8362,7 @@
 {"id":"MONDO:0020072","label":"epilepsy in children","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0020073","label":"adolescent-onset epilepsy syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0020075","label":"genetic non-syndromic obesity","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0020077","label":"myelodysplastic/myeloproliferative disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0020078","label":"acute myeloid leukemia with recurrent genetic anomaly","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0020081","label":"macrophage or histiocytic tumor","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0020082","label":"dendritic cell tumor","obsolete":false,"synonyms":[]}
@@ -7961,6 +8401,7 @@
 {"id":"MONDO:0020123","label":"metabolic myopathy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0020125","label":"acquired neuromuscular junction disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0020127","label":"genetic peripheral neuropathy","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0020128","label":"motor neuron disorder","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0020129","label":"acquired motor neuron disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0020130","label":"malformation of the cerebellar vermis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0020131","label":"malformation of the cerebellar hemispheres","obsolete":false,"synonyms":[]}
@@ -8109,6 +8550,7 @@
 {"id":"MONDO:0020287","label":"pulmonary artery or pulmonary branch anomaly","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0020288","label":"atrioventricular valve anomaly","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0020289","label":"congenital tricuspid malformation","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0020290","label":"familial atrioventricular septal defect","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0020291","label":"hypoplastic right heart syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0020292","label":"congenital anomaly of the great arteries","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0020293","label":"ascending aorta anomaly","obsolete":false,"synonyms":[]}
@@ -8326,6 +8768,7 @@
 {"id":"MONDO:0020544","label":"streptococcal toxic shock-like syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0020545","label":"staphylococcal toxic-shock syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0020546","label":"acute graft versus host disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0020547","label":"chronic graft versus host disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0020548","label":"cicatricial pemphigoid","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0020549","label":"invasive mole","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0020550","label":"gestational choriocarcinoma","obsolete":false,"synonyms":[]}
@@ -8346,9 +8789,15 @@
 {"id":"MONDO:0020569","label":"intermediate DEND syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0020571","label":"relapsing epidemic typhus","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0020572","label":"causalgia","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0020579","label":"mucositis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0020590","label":"mycobacterial infectious disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0020635","label":"anaplastic meningioma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0020638","label":"superficial spreading melanoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0020642","label":"polycystic kidney disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0020697","label":"lung epithelial-myoepithelial carcinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0020753","label":"Orthocoronavirinae infectious disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0020794","label":"colorectal medullary carcinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0020804","label":"basal cell carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0020849","label":"immunodeficiency 57","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021001","label":"hemochromatosis type 1","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021008","label":"secondary antiphospholipid syndrome","obsolete":false,"synonyms":[]}
@@ -8365,25 +8814,42 @@
 {"id":"MONDO:0021042","label":"glioma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021054","label":"bone sarcoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021055","label":"familial adenomatous polyposis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0021061","label":"neurofibromatosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021062","label":"Kindler syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0021063","label":"malignant colon neoplasm","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021066","label":"urinary system neoplasm","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0021071","label":"laryngeal neoplasm","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021085","label":"stomach cancer","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021092","label":"fallopian tube cancer","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021094","label":"primary immunodeficiency disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0021100","label":"breast neoplasm","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021102","label":"prostate phyllodes tumor","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0021108","label":"meningitis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0021113","label":"respiratory failure","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0021117","label":"lung neoplasm","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0021121","label":"hemangioendothelioma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021123","label":"Ewing sarcoma/peripheral primitive neuroectodermal tumor of bone","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0021124","label":"female infertility","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0021148","label":"female reproductive system neoplasm","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021165","label":"mammary Paget's disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021171","label":"Timothy syndrome type 1","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021181","label":"inherited blood coagulation disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021184","label":"deltaretrovirus infections","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021187","label":"hyperlipidemia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021192","label":"odontogenic tumor","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0021193","label":"neuroepithelial neoplasm","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021198","label":"rare genetic disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021200","label":"rare disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021220","label":"eye neoplasm","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0021251","label":"endometrium neoplasm","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0021253","label":"gallbladder neoplasm","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0021259","label":"prostate neoplasm","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0021310","label":"malignant tumor of neck","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021311","label":"parathyroid carcinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0021355","label":"neoplasm of esophagus","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021357","label":"salivary gland neoplasm","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021360","label":"parathyroid neoplasm","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0021364","label":"neoplasm of oropharynx","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021367","label":"leukemia, myeloid, accelerated-phase","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021547","label":"amelogenesis imperfecta type 3B","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021568","label":"tubulopathy","obsolete":false,"synonyms":[]}
@@ -8391,19 +8857,26 @@
 {"id":"MONDO:0021573","label":"oocyte maturation defect 2","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021574","label":"oocyte maturation defect 3","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021575","label":"oocyte maturation defect 4","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0021632","label":"primary brain neoplasm","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021633","label":"astrocytoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021637","label":"low grade glioma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0021657","label":"ovarian sex cord-stromal tumor","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021660","label":"deep dermatophytosis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0021661","label":"coronary atherosclerosis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0021662","label":"bile duct neoplasm","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021664","label":"cervical aortic arch","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0021667","label":"neuralgia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021918","label":"arena syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021979","label":"Basaran Yilmaz syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0021994","label":"Berk–Tabatznik syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0022025","label":"Boylan Dew Greco syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0022089","label":"triphalangeal thumbs-brachyectrodactyly syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0022151","label":"Chitty Hall Webb syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0022308","label":"corticobasal degeneration disorder","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0022311","label":"Cote Katsantoni syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0022326","label":"3 methylcrotonyl-coa carboxylase 1 deficiency","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0022414","label":"allain-babin-demarquez syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0022430","label":"persistent fetal circulation syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0022457","label":"ankyloblepharon filiforme-imperforate anus syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0022463","label":"anophthalmia-megalocornea-cardiopathy-skeletal anomalies syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0022469","label":"aortic arch defects","obsolete":false,"synonyms":[]}
@@ -8484,14 +8957,19 @@
 {"id":"MONDO:0024266","label":"patent ductus arteriosus 3","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0024281","label":"juvenile rheumatoid arthritis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0024287","label":"vascular malformation","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0024291","label":"vascular malformation","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0024296","label":"vascular neoplasm","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0024304","label":"ichthyosis vulgaris","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0024309","label":"hereditary sensory and autonomic neuropathy type 2A","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0024315","label":"parasitic infectious diseases","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0024323","label":"glomangiomyoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0024327","label":"chronic renal failure syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0024330","label":"infectious otitis media","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0024331","label":"colorectal carcinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0024332","label":"perennial allergic rhinitis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0024336","label":"vulva adenocarcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0024340","label":"retinoblastoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0024355","label":"respiratory tract infectious disorder","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0024378","label":"advanced sleep phase syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0024386","label":"large cell lung carcinoma, clear cell variant","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0024418","label":"muscular fibrosis multifocal obstructed vessels","obsolete":false,"synonyms":[]}
@@ -8540,6 +9018,8 @@
 {"id":"MONDO:0024618","label":"poliovirus infection","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0024644","label":"myocardial ischemia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0024674","label":"Pancoast syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0024677","label":"pancreatic insulinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0024686","label":"tenosynovial giant cell tumor, diffuse type","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0025169","label":"acquired Creutzfeldt-Jakob disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0025511","label":"inherited neuroendocrine tumor","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0026777","label":"VEXAS syndrome","obsolete":false,"synonyms":[]}
@@ -8562,6 +9042,7 @@
 {"id":"MONDO:0030996","label":"bleeding disorder, platelet-type, 24","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0031007","label":"spondyloepiphyseal dysplasia, sensorineural hearing loss, intellectual developmental disorder, and Leber congenital amaurosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0031009","label":"Glanzmann thrombasthenia 2","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0031037","label":"famililal cerebral cavernous malformations","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0031219","label":"mismatch repair cancer syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0031332","label":"Glanzmann thrombasthenia 1","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0032600","label":"Snijders Blok-Campeau syndrome","obsolete":false,"synonyms":[]}
@@ -8612,14 +9093,28 @@
 {"id":"MONDO:0036193","label":"Parkinsonism with polyneuropathy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0036212","label":"cataracts, spastic paraparesis, and speech delay","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0037255","label":"ovarian serous tumor","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0037256","label":"serous neoplasm","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0041656","label":"ST-elevation myocardial infarction","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0042494","label":"childhood malignant melanoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0042974","label":"parainfluenza virus type 3 infectious disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0042981","label":"aortic valve stenosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0042982","label":"GATA2 deficiency with susceptibility to MDS/AML","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0043218","label":"neurovascular disorder","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0043233","label":"exfoliative dermatitis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0043510","label":"brain injury","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0043541","label":"viral conjunctivitis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0043693","label":"alcoholic liver disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0043789","label":"serum sickness","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0043797","label":"spinal cord injury","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0043839","label":"ulcer disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0043885","label":"eye infectious disorder","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0043923","label":"lichen planus, oral","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0044014","label":"postpartum thyroiditis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0044212","label":"chronic idiopathic urticaria","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0044306","label":"Neurodevelopmental disorder with epilepsy, cataracts, feeding difficulties, and delayed brain myelination","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0044336","label":"colorectal signet ring cell carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0044645","label":"familial monosomy 7 syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0044704","label":"oropharynx squamous cell carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0044724","label":"3-methylglutaconic aciduria type IX","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0044738","label":"Gabriele-de Vries syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0044744","label":"prekallikrein deficiency","obsolete":false,"synonyms":[]}
@@ -8628,6 +9123,9 @@
 {"id":"MONDO:0044881","label":"hematopoietic and lymphoid cell neoplasm","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0044903","label":"myelofibrosis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0044912","label":"metastatic malignant neoplasm in the spinal cord","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0044917","label":"T-lymphoblastic lymphoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0044926","label":"oropharyngeal carcinoma","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0044937","label":"rectal carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0054559","label":"congenital disorder of glycosylation type IIq","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0054577","label":"bleeding disorder, platelet-type, 21","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0054636","label":"Skraban-Deardorff syndrome","obsolete":false,"synonyms":[]}
@@ -8641,13 +9139,23 @@
 {"id":"MONDO:0060533","label":"microcephaly, short stature, and limb abnormalities","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0060582","label":"auditory neuropathy and optic atrophy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0060707","label":"Ververi-Brady syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0100053","label":"anaphylaxis","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0100062","label":"genetic developmental and epileptic encephalopathy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0100079","label":"developmental and epileptic encephalopathy, 6A","obsolete":false,"synonyms":["DEE6A","EIEE6","epileptic encephalopathy, early infantile, 6"]}
 {"id":"MONDO:0100083","label":"hereditary thrombocytopenia and hematological cancer predisposition syndrome associated with RUNX1","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0100087","label":"familial Alzheimer disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0100096","label":"COVID-19","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0100116","label":"Middle East respiratory syndrome","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0100130","label":"adult acute respiratory distress syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0100135","label":"Dravet syndrome","obsolete":false,"synonyms":["DS","Dravet","SME","SMEB","myoclonic epilepsy, severe, of infancy","severe myoclonic epilepsy of infancy"]}
+{"id":"MONDO:0100192","label":"liver failure","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0100233","label":"long COVID-19","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0100244","label":"paroxysmal nocturnal hemoglobinuria","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0100280","label":"Waldenstrom macroglobulinemia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0100287","label":"POLE-related polyposis and colorectal cancer syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0100301","label":"hemangioma, capillary infantile, susceptibility to","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0100313","label":"focal segmental glomerulosclerosis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0100338","label":"urinary tract infection","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0100339","label":"Friedreich ataxia","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0100342","label":"malignant glioma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0100352","label":"episodic kinesigenic dyskinesia 1","obsolete":false,"synonyms":[]}
@@ -8661,12 +9169,14 @@
 {"id":"MONDO:0100424","label":"acute myeloid leukemia, NRAS gene mutation","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0100428","label":"Fazio-Londe disease","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0100429","label":"intrahepatic cholestasis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0100431","label":"migraine without aura","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0100464","label":"acid sphingomyelinase deficiency","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0100573","label":"combined generalized and focal epilepsy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0100610","label":"Asperger syndrome","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0100630","label":"acquired sleep-related hypermotor epilepsy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0700041","label":"neuroblastoma, susceptibility to, 2","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0700090","label":"familial temporal lobe epilepsy 1","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0700115","label":"proliferative vitreoretinopathy","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0700161","label":"canine gastrointestinal stromal tumor, KIT-related, dog","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0700215","label":"NTRK fusion positive cancer","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0700216","label":"RET fusion positive cancer","obsolete":false,"synonyms":[]}
@@ -8678,7 +9188,9 @@
 {"id":"MONDO:0800446","label":"bleeding diathesis due to thromboxane A2 receptor variants","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0800467","label":"dyskeratosis congenita and related telomere biology disorder","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0800504","label":"idiopathic pulmonary fibrosis","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0810000","label":"choroidal neovascularization","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0850289","label":"human betaherpesvirus 5 infectious disease","obsolete":false,"synonyms":[]}
+{"id":"MONDO:0850302","label":"intracranial meningioma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0850345","label":"lung pleomorphic carcinoma","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0859244","label":"phosphoribosylaminoimidazole carboxylase deficiency","obsolete":false,"synonyms":[]}
 {"id":"MONDO:0859267","label":"tumor predisposition syndrome 2","obsolete":false,"synonyms":[]}
