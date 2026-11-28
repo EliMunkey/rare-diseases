@@ -163,6 +163,17 @@ run next; [ "$rc" = 0 ] || fail "next with a key"
 printf '{"id": "MONDO:0010526"}\n' > "$t/a.json"; run answer "$U1" "$t/a.json"; [ "$rc" = 0 ] || fail "an answer with a key"
 [ "$(cat "$t/desk/rdkey.$(ls "$t/desk" | grep -c '^body\.')" 2>/dev/null)" = "$sec" ] || fail "the answer did not carry the key as x-rd-key"
 ! grep -qF "$sec" "$t/desk/log" || fail "the key reached a URL"
+# rt2 (28 Nov): the key is made exclusively (never two secrets, never a half-written file), and each answer's header file
+# is its own private temporary file, removed when the request ends.
+fresh; unit_link "$S1" | with_pins "$TV" same | routes
+kp=(); for i in 1 2 3 4 5 6 7 8; do (cd "$t/repo" && PATH="$t/bin:$PATH" PNP_DESK="$D" /bin/bash tools/rare.sh key > "$t/key.$i" 2>&1) & kp+=($!); done; wait "${kp[@]}"
+sec="$(cat "$t/repo/.pnp/key")"; [[ "$sec" =~ ^[0-9a-f]{64}$ ]] || fail "concurrent key runs left no whole key"
+kh="$(python3 -I -c 'import hashlib,sys; print(hashlib.sha256(sys.argv[1].encode()).hexdigest())' "$sec")"
+for i in 1 2 3 4 5 6 7 8; do grep -qF "$kh" "$t/key.$i" || fail "concurrent key run $i printed another key: $(cat "$t/key.$i")"; done
+[ -z "$(ls -A "$t/repo/.pnp" | grep -v '^key$' | grep -v '^raredx$')" ] || fail "key left a temporary file: $(ls -A "$t/repo/.pnp")"
+run next; printf '{"id": "MONDO:0010526"}\n' > "$t/a.json"; run answer "$U1" "$t/a.json"; [ "$rc" = 0 ] || fail "an answer after concurrent keys"
+[ -z "$(ls -A "$t/repo/.pnp/raredx" | grep 'key')" ] || fail "an answer left its key header behind: $(ls -A "$t/repo/.pnp/raredx")"
+! grep -qE '\.key\.header"' "$script" || fail "the header file has a fixed name"
 
 # THE PINNED ID TABLES: a LINK id that is not a row of the clone's data/release.<PREFIX>.jsonl is refused at check, with
 # nothing sent; next compares the clone's pins with the desk's (status.json pins) and says which side is older

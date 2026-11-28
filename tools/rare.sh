@@ -473,14 +473,18 @@ print(l if re.fullmatch(r"[A-Za-z0-9-]{1,64}", l) else "")' "$RXS/$1.json"; }
     py check "$id" "${3:?the answer file}" "$RXS/$id.sent.json"
     # THE KEY (the claim door): with .pnp/key, the answer carries the secret as x-rd-key, read by curl from a 0600 file
     # (never on its command line, never in the URL); the desk keeps only its sha256.
-    kh=(); if [ -s "$STATE/key" ]; then ( umask 077; printf 'x-rd-key: %s\n' "$(head -c 64 "$STATE/key")" > "$RXS/.key.header" ); kh=(-H "@$RXS/.key.header"); fi
-    post answer "$id" "$RX/answer?lease=$l" -H 'content-type: application/json' ${kh[@]+"${kh[@]}"} --data-binary "@$RXS/$id.sent.json" || { r=$?; rm -f "$RXS/.key.header"; exit "$r"; }
-    rm -f "$RXS/.key.header"
+    # Each request has its own private header file (mktemp: 0600, a random name), removed when the script ends however it ends.
+    kh=(); if [ -s "$STATE/key" ]; then hdr="$(mktemp "$RXS/.hdr.XXXXXXXX")"; trap 'rm -f "$hdr"' EXIT
+      printf 'x-rd-key: %s\n' "$(head -c 64 "$STATE/key")" > "$hdr"; kh=(-H "@$hdr"); fi
+    post answer "$id" "$RX/answer?lease=$l" -H 'content-type: application/json' ${kh[@]+"${kh[@]}"} --data-binary "@$RXS/$id.sent.json"
     ;;
   key)
     # THE KEY: 32 random bytes as 64 hex, made once, 0600; only its sha256 ever leaves this machine in the clear (in the
     # CONTRIBUTORS.json entry). Losing it means a new key and an edit of your own entry.
-    [ -s "$STATE/key" ] || ( umask 077; python3 -I -c 'import secrets; print(secrets.token_hex(32), end="")' > "$STATE/key" ); chmod 600 "$STATE/key"
+    # Made EXCLUSIVELY (rt2, 28 Nov): written whole to a private temporary file, then hard-linked to .pnp/key, which fails if
+    # the key exists; two runs at once keep one secret, and no run ever reads a half-written one.
+    if [ ! -e "$STATE/key" ]; then tmpk="$(mktemp "$STATE/.key.XXXXXXXX")"
+      python3 -I -c 'import secrets; print(secrets.token_hex(32), end="")' > "$tmpk"; ln "$tmpk" "$STATE/key" 2>/dev/null || true; rm -f "$tmpk"; fi
     login="$(gh api user --jq .login)"; [[ "$login" =~ ^[A-Za-z0-9-]{1,39}$ ]] || { echo "gh did not name a GitHub handle: gh auth login" >&2; exit 1; }
     python3 -I -c 'import hashlib,re,sys; k=open(sys.argv[1]).read()
 if not re.fullmatch(r"[0-9a-f]{64}", k): sys.exit("the key in .pnp/key is not 64 hex characters: move it away and run tools/rare.sh key again")
