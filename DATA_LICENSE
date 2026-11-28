@@ -58,6 +58,8 @@ They are used here to check answers. Each table's upstream content is under its 
       The ids are those of ChEMBL, RxNorm and the FDA Unique Ingredient Identifier, as Wikidata
       records them; the labels and synonyms are Wikidata's.
       License: CC0 1.0 for structured data, https://www.wikidata.org/wiki/Wikidata:Licensing
+      A row taken from ChEMBL itself rather than from Wikidata is ChEMBL data (EMBL-EBI),
+      https://www.ebi.ac.uk/chembl/, licensed CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/
 
   release.UNIPROT.jsonl
       UniProt (the UniProt Consortium), https://www.uniprot.org/
