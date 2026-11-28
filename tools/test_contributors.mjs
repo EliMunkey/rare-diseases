@@ -61,3 +61,13 @@ test('7. main itself (no author): a valid file passes; the empty starting file p
   assert.equal(check({ head: doc(['a1', K(1)], ['A1', K(2)]) }).ok, false, 'a github listed twice, case aside');
   assert.equal(check({ head: doc(['a1', K(1)], ['b1', K(1)]) }).ok, false, 'a key hash listed twice');
 });
+
+test('8. the base must be a valid file on main (rt1): an invalid or missing base refuses even one valid self-claim', () => {
+  const claim = doc(['Carol-3', K(3)]);
+  for (const base of ['{"contributors": null}', 'not json', '{"contributors": [], "x": 1}', doc(['a1', K(1)], ['A1', K(2)])]) {
+    const r = check({ base, head: claim, author: 'carol-3', changed: ['CONTRIBUTORS.json'] });
+    assert.equal(r.ok, false, base.slice(0, 40)); assert.match(r.errors.join('\n'), /main: /);
+  }
+  const none = check({ base: null, head: claim, author: 'carol-3', changed: ['CONTRIBUTORS.json'] });
+  assert.equal(none.ok, false); assert.match(none.errors.join('\n'), /not on main/);
+});

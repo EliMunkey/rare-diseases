@@ -39,8 +39,10 @@ export function check({ base = null, head, author = null, changed = null }) {
   const now = parse(head, errors);
   if (author === null) return { ok: errors.length === 0, errors };
   if (changed && (changed.length !== 1 || changed[0] !== FILE)) errors.push(`a claim changes only ${FILE} (this one changes ${changed.length} paths)`);
-  const was = parse(base ?? '{"contributors": []}', [], 'main') ?? [];
-  if (!now) return { ok: false, errors };
+  // THE BASE IS MAIN'S FILE, whole and valid (rt1, 28 Nov: an invalid base was read as empty and let a claim through). A
+  // claim is never the file's first commit: CONTRIBUTORS.json comes to main from a maintainer, and a claim needs it there.
+  const was = base === null ? (errors.push(`main: ${FILE} is not on main yet; a claim needs it there`), null) : parse(base, errors, 'main');
+  if (!now || !was) return { ok: false, errors };
   // One entry, by login, may differ between main and the pull request (added, edited or removed), and it is the author's.
   const byLogin = (xs) => new Map(xs.map((e) => [e.github.toLowerCase(), JSON.stringify(e)]));
   const a = byLogin(was); const b = byLogin(now);
@@ -53,7 +55,7 @@ export function check({ base = null, head, author = null, changed = null }) {
 
 if (import.meta.url === `file://${process.argv[1]}`) {
   const arg = (n) => { const i = process.argv.indexOf(`--${n}`); return i > 0 ? process.argv[i + 1] : null; };
-  const read = (p) => (p ? readFileSync(p, 'utf8') : null);
+  const read = (p) => { if (!p) return null; try { return readFileSync(p, 'utf8'); } catch { return null; } }; // a missing base file is refused by check()
   const changed = arg('changed') ? read(arg('changed')).split('\n').map((l) => l.trim()).filter(Boolean) : null;
   const r = check({ base: read(arg('base')), head: read(arg('head')), author: arg('author'), changed });
   if (r.ok) { console.log(r.changed ? `yes: ${r.changed} changes their own entry` : 'yes'); process.exit(0); }
