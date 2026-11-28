@@ -47,8 +47,12 @@ never add one: nothing is shown as checked or agreed because a reviewer judged i
 ## The four stages (rare diseases)
 
 **Sources.** Today's units ask for the standard id of a drug, gene or disease name that our own team
-listed; each answer is checked against small tables of names and ids drawn from public sources (the
-MONDO ontology, Wikidata and UniProt), and each table is pinned by its checksum.
+listed; each answer is checked against small tables of names and ids drawn from public sources, and
+each table is pinned by its checksum. The sources: the Mondo Disease Ontology (CC BY 4.0,
+https://creativecommons.org/licenses/by/4.0/), the Human Phenotype Ontology (its own terms,
+https://hpo.jax.org/app/license), Wikidata (CC0 1.0, https://www.wikidata.org/wiki/Wikidata:Licensing)
+and UniProt (CC BY 4.0, https://www.uniprot.org/help/license). [DATA_LICENSE](DATA_LICENSE) gives each
+table's source and license in detail.
 
 **The answer door.** Answers go to one door on the desk as structured fields only (ids, fixed choices
 and byte offsets) checked against a fixed schema; free text is refused, an answer is capped at 32 KB,

@@ -80,5 +80,6 @@ removed, or to report a problem: hello@brilliant.design.
 ## Licenses
 
 - Code (`tools/`): Apache License 2.0, see [LICENSE](LICENSE).
-- Data, schemas, id tables and `VALIDATION.md`: CC BY-SA 4.0, see [DATA_LICENSE](DATA_LICENSE),
-  which also names the upstream source of each id table.
+- Our own work (the selection of the id tables, pins.json, schemas, `VALIDATION.md` and contributed
+  answers): CC BY-SA 4.0, see [DATA_LICENSE](DATA_LICENSE). The ids, labels and synonyms inside each id
+  table stay under their upstream source's own terms, which DATA_LICENSE gives table by table.
